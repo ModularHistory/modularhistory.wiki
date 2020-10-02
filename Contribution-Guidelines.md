@@ -20,10 +20,6 @@ If you've been added to the repo members, you can create a branch for your chang
 - ...
     - ...
 
-- ...
-    - ...
-
-
 ### Make your changes
 
 Run the setup script before working on any code changes:
@@ -34,12 +30,7 @@ Run the setup script before working on any code changes:
 
 Then write your code.
 
-Make migrations.
-
-How to reset migrations: 
-https://simpleisbetterthancomplex.com/tutorial/2016/07/26/how-to-reset-migrations.html
-
-Before running migrations, create a db backup:
+Before running database migrations, create a db backup:
 ```
 python manage.py dbbackup
 ```
