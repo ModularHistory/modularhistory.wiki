@@ -44,7 +44,7 @@ See https://coverage.readthedocs.io/en/coverage-5.2/.
 
 ### Review your changes
 
-Lint the code (using [flake8](https://flake8.pycqa.org/en/latest)):
+Lint the code:
 ```
-flake8
+invoke lint
 ```
