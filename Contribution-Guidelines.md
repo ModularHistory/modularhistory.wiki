@@ -32,7 +32,9 @@ python manage.py dbbackup
 
 After adding some code, run tests coverage to determine what needs to be tested:
 
-```invoke test```
+```
+invoke test
+```
 
 ModularHistory's tests are run with `coverage` (see https://coverage.readthedocs.io/en/coverage-5.2/), which should provide information about what tests are missing.
 
