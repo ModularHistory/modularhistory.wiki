@@ -42,6 +42,9 @@ ModularHistory's tests are run with `coverage` (see https://coverage.readthedocs
 coverage html
 ```
 
+References:
+* https://github.com/django-webtest/django-webtest
+
 ### Review your changes
 
 Lint the code:
