@@ -36,13 +36,16 @@ After adding some code, run tests coverage to determine what needs to be tested:
 invoke test
 ```
 
-ModularHistory's tests are run with `coverage` (see https://coverage.readthedocs.io/en/coverage-5.2/), which should provide information about what tests are missing.
+ModularHistory's tests are run with `coverage` (see https://coverage.readthedocs.io/en/coverage-5.2/), which should provide information about what tests are missing.  To view an HTML report of the coverage results, run the following:
 
-```coverage run --source='.' manage.py test && coverage html```
+```
+coverage html
+```
 
 ### Review your changes
 
 Lint the code:
+
 ```
 invoke lint
 ```
