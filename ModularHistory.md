@@ -10,5 +10,8 @@ ModularHistory.com is a web application built with a tech stack including [Djang
 * [Nginx](https://www.nginx.com/) is used as a reverse proxy to serve static files (JS, CSS, media files, etc.) and route other requests to ModularHistory's Django and Next.js servers.
 * [Docker](https://www.docker.com/) is used to reliably connect the processes that power ModularHistory, both in development and production environments.
 
+# Contribution Guidelines
+See [Contribution Guidelines](https://github.com/ModularHistory/modularhistory/wiki/Contribution-Guidelines).
+
 
 
