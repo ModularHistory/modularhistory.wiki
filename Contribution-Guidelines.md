@@ -15,12 +15,12 @@ For instructions on setting up a development environment, see [Dev Environment S
 
 To create branches without forking the project, you must be a repository member. Otherwise, you can fork the project and then create a branch.
 
-**All development efforts should be associated with an [issue](https://github.com/ModularHistory/modularhistory/issues).** Your branch name should be in the following format: `XXX: brief summary` (with XXX being the issue number). For example, to create a branch for issue #234, involving Reactifying user authentication, you could use the following: 
+**All development efforts should be associated with an [issue](https://github.com/ModularHistory/modularhistory/issues).** Your branch name should be the issue number. For example, to create a branch for issue #234, you could use the following: 
 
 ```
 git checkout main && git pull
 
-git checkout -b '234: reactify user auth'
+git checkout -b 234
 ```
 
 ### Make your changes
