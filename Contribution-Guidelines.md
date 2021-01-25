@@ -59,8 +59,15 @@ Fix any problems identified by the linters, then run tests again.
 ### Push your changes; create a pull request
 
 Push your changes:
-```git push```
+
+```
+git push
+```
 
 The output from this command should include a link to create a pull request. When you create the pull request, add a comment to the pull request description saying `closes <issue#>`, e.g., `closes 234`. This comment will automatically cause the issue to be linked to your pull request, so that the issue is automatically closed after the pull request is approved and merged to the `main` branch.
 
 To improve the odds of your pull request being reviewed quickly, you can tag one or more reviewers in a separate comment on the pull request (e.g., `@jacob`).
+
+## Content management
+
+Currently, only site administrators can directly update content. To suggest content changes, please [create an issue](https://github.com/ModularHistory/modularhistory/issues).
