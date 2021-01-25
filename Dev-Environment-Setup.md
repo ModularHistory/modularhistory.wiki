@@ -1,4 +1,4 @@
-1. [Install Docker](https://docs.docker.com/get-docker/).
+1. Install [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/).
 2. Clone the modularhistory repository.
 ```
 git clone https://github.com/ModularHistory/modularhistory.git
