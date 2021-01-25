@@ -1,5 +1,17 @@
-Run the setup script before working on any code changes:
-
+1. [Install Docker](https://docs.docker.com/get-docker/).
+2. Clone the modularhistory repository.
 ```
-./setup.sh
+git clone https://github.com/ModularHistory/modularhistory.git
+```
+3. Run ModularHistory's setup script:
+```
+cd modularhistory && ./setup.sh
+```
+4. Spin everything up.
+```
+docker-compose up -d --build dev
+```
+5. Watch the container logs to make sure things are healthy.
+```
+docker-compose logs -f
 ```
