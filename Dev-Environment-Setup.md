@@ -8,6 +8,9 @@ git clone https://github.com/ModularHistory/modularhistory.git
 cd modularhistory && ./setup.sh
 ```
 4. Create a .env file containing necessary environment variables (e.g., credentials).
+```
+invoke write-env-file
+```
 5. Spin everything up.
 ```
 docker-compose up -d --build dev
