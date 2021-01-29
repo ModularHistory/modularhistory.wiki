@@ -1,7 +1,7 @@
 # Prereqs
 * [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/)
 * A [GitHub Personal Access Token](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token) with `repo` and `workflow` permissions
-* Windows users only: [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+* **Windows users only**: [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 
 # Recommendations
 * Use [Visual Studio Code](https://code.visualstudio.com/), [PyCharm](https://www.jetbrains.com/pycharm/), or a similar full-featured IDE
@@ -18,9 +18,9 @@
    cd modularhistory && ./setup.sh
    ```
    If the script fails (without providing instructions on how to proceed), please [report the issue](https://github.com/ModularHistory/modularhistory/issues).
-3. Create a .env file containing necessary environment variables (e.g., credentials).
+3. Seed your dev environment with media files, a .env file, and a db init script.
    ```
-   poetry run invoke get-env-file
+   poetry run invoke seed --remote
    ```
 4. Spin everything up.
    ```
