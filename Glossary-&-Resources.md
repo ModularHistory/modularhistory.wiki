@@ -1,5 +1,14 @@
+Use this page to learn about concepts and tools/technologies relevant to the development of the ModularHistory web app.
 
-# Glossary
+***
+
+# Concepts
+## Single Page Application (SPA)
+https://medium.com/@NeotericEU/single-page-application-vs-multiple-page-application-2591588efe58
+
+***
+
+# Tools & Technologies
 ## Django
 Django's [official documentation](https://www.djangoproject.com/start/) is excellent.
 
@@ -16,6 +25,3 @@ Consider completing the [official tutorial](https://reactjs.org/tutorial/tutoria
 NextJS is a React framework, so the syntax for everything is basically the same as vanilla React, but Next provides several useful features out of the box, including client-side routing and server-side rendering. I recommend completing their tutorial and then browsing the docs:
 https://nextjs.org/learn/basics/create-nextjs-app
 https://nextjs.org/docs/getting-started
-
-## Single Page Application (SPA)
-https://medium.com/@NeotericEU/single-page-application-vs-multiple-page-application-2591588efe58
