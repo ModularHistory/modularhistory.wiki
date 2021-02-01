@@ -8,7 +8,7 @@ ModularHistory.com is a web application built with a tech stack including [Djang
 * [Next.js](https://nextjs.org/docs), a [React](https://reactjs.org/) framework, is used for some of ModularHistory's interactive pages. ModularHistory's Nginx reverse proxy determines whether to route a request to the Django server or the Next.js server. When the Next.js server receives requests, it in turn makes requests to the ModularHistory's (Django) API to retrieve data. Eventually, when Django templates and JavaScript files are converted to JSX/TSX files, Next.js will power most of ModularHistory's front end.
 * [PostgreSQL](https://www.postgresql.org/) is ModularHistory's database engine. Django interacts with the database.
 * [Nginx](https://www.nginx.com/) is used as a reverse proxy to serve static files (JS, CSS, media files, etc.) and route other requests to ModularHistory's Django and Next.js servers.
-* [Docker](https://www.docker.com/) is used to reliably connect the processes that power ModularHistory, both in development and production environments.
+* [Docker](https://www.docker.com/) and [Docker Compose](https://docs.docker.com/compose/) are used to reliably connect the processes that power ModularHistory, in both development and production environments.
 
 # Contribution Guidelines
 See [Contribution Guidelines](https://github.com/ModularHistory/modularhistory/wiki/Contribution-Guidelines).
