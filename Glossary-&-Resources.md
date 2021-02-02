@@ -1,4 +1,4 @@
-This page introduces concepts and tools/technologies relevant to the development of ModularHistory.
+This page introduces concepts and tools/technologies relevant to the development of ModularHistory.com.
 
 ***
 
