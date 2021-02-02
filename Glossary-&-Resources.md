@@ -1,4 +1,4 @@
-Use this page to learn about concepts and tools/technologies relevant to the development of the ModularHistory web app.
+This page introduces concepts and tools/technologies relevant to the development of ModularHistory.
 
 ***
 
