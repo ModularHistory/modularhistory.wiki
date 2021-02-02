@@ -1,8 +1,8 @@
 This page introduces concepts and tools/technologies relevant to ModularHistory.com's development.
 
 ***
-
 - [Concepts](#concepts)
+  * [API](#api)
   * [Database](#database)
   * [Model-View-Controller (MVC) pattern](#model-view-controller--mvc--pattern)
     + [Models](#models)
@@ -21,9 +21,15 @@ This page introduces concepts and tools/technologies relevant to ModularHistory.
   * [Python](#python)
   * [React](#react)
 
+<small><i>Table of contents generated with <a href='http://ecotrust-canada.github.io/markdown-toc/'>markdown-toc</a></i></small>
 ***
 
 # Concepts
+
+## API
+An API, or Application Program Interface, is (conceptually) code that enables an application to respond to requests from other applications. In the context of web applications, an API could allow a web app to accept an HTTP request from another application, process the request, and send back data as a response (typically in JSON format). APIs define the kinds of calls or requests that can be made from other applications, the data formats that should be used in requests, and the data formats that should be expected in responses from the API.
+
+Examples of APIs include the authentication APIs provided by applications like Facebook, which enable any web application to allow users to sign in via Facebook. When a user attempts to sign in via Facebook, the web application uses Facebook's API to send a request to Facebook; Facebook authenticates the user; and Facebook sends back a JSON response (containing data like the authentication status, an access token, and an expiry time) to the web app, which then signs in the user. Incidentally, ModularHistory uses authentication APIs provided by Facebook, Twitter, and Google. ModularHistory's back-end Django application also provides an API that enables ModularHistory's front-end Next.JS application to dynamically request data; the data (e.g., a list of historical occurrences) is serialized to JSON format and sent back to the front-end Next.JS application, which processes the JSON and uses it to render the page that is displayed to the end user.
 
 ## Database
 A database is a persistent collection of structured data controlled by a database management system (DBMS). Databases can be [relational](https://en.wikipedia.org/wiki/Relational_database) (using SQL) or [non-relational](https://en.wikipedia.org/wiki/NoSQL) (NoSQL). ModularHistory uses a [PostgreSQL](https://www.postgresql.org/) relational database to store its collections of historical occurrences, quotes, sources, etc.
@@ -103,7 +109,3 @@ Next.JS is a [React](https://github.com/ModularHistory/modularhistory/wiki/Gloss
 * [https://en.wikipedia.org/wiki/React_(web_framework)](https://en.wikipedia.org/wiki/React_(web_framework))
 * [https://reactjs.org/docs/getting-started.html](https://reactjs.org/docs/getting-started.html)
 * Official tutorial: [https://reactjs.org/tutorial/tutorial.html](https://reactjs.org/tutorial/tutorial.html)
-
-***
-
-<small><i>Table of contents generated with <a href='http://ecotrust-canada.github.io/markdown-toc/'>markdown-toc</a></i></small>
