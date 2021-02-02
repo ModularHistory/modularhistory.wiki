@@ -104,6 +104,13 @@ Next.JS is a [React](https://github.com/ModularHistory/modularhistory/wiki/Gloss
 * https://nextjs.org/docs/getting-started
 * https://nextjs.org/learn/basics/create-nextjs-app
 
+## Nginx
+[Nginx](https://www.nginx.com/) is open-source software for high-performance web serving, reverse proxying, caching, load balancing, and more. It has better performance than Apache (the other, older open-source software for web servers). ModularHistory.com uses an Nginx server to:
+* serve static files (CSS, JS, images, etc.)
+* reverse proxy the back-end (Django) and front-end (Next.JS) servers so that they can receive and respond to HTTP requests
+
+Nginx configuration files for ModularHistory's development and production environments live in [config/nginx](https://github.com/ModularHistory/modularhistory/tree/main/config/nginx).
+
 ## PostgreSQL
 [PostgreSQL](https://www.postgresql.org/), aka Postgres, is "the world's most advanced open-source relational database." 
 
