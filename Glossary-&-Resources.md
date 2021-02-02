@@ -62,7 +62,7 @@ An ORM is simply a code library that enables us to interact with a relational da
 ## Single Page Application (SPA)
 A [single-page application](https://en.wikipedia.org/wiki/Single-page_application) (SPA) dynamically rewrites a single web page with new content from the web server, rather than loading entirely new pages. This generally improves page-load times and makes the app feel more like a native app than a traditional website. Examples of SPAs include GitHub, Facebook, and Google Maps: when you click internal links in these web apps, they use JavaScript to request new content and load that content onto the existing page, rather than requesting entirely new pages. Front-end JavaScript frameworks such as [React](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#react) (which was developed by Facebook) are designed primarily to support single-page applications.
 
-ModularHistory is in the process of being converted from a multi-page application (using pages rendered by Django) to a single-page application (using a page rendered by React, supported by a Django API).
+ModularHistory is in the process of being converted from a multi-page application (using pages rendered by Django) to a single-page application (using a single page rendered by React/Next.JS, supported by a Django API).
 
 For a longer explanation of single-page applications vs. multiple-page applications, see [https://medium.com/@NeotericEU/single-page-application-vs-multiple-page-application-2591588efe58](https://medium.com/@NeotericEU/single-page-application-vs-multiple-page-application-2591588efe58).
 
