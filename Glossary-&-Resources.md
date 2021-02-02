@@ -10,6 +10,7 @@ This page introduces concepts and tools/technologies relevant to ModularHistory.
     + [Controllers](#controllers)
   * [Object Relation Mapping (ORM)](#object-relation-mapping--orm-)
   * [Single Page Application (SPA)](#single-page-application--spa-)
+  * [Server-Side Rendering (SSR)](#server-side-rendering--ssr-)
 - [Tools & Technologies](#tools---technologies)
   * [Django](#django)
     + [Django models](#django-models)
@@ -60,6 +61,9 @@ ModularHistory is in the process of being converted from a multi-page applicatio
 
 For a longer explanation of single-page applications vs. multiple-page applications, see [https://medium.com/@NeotericEU/single-page-application-vs-multiple-page-application-2591588efe58](https://medium.com/@NeotericEU/single-page-application-vs-multiple-page-application-2591588efe58).
 
+## Server Side Rendering (SSR)
+See https://www.educative.io/edpresso/what-is-server-side-rendering.
+
 ***
 
 # Tools & Technologies
@@ -76,9 +80,7 @@ ModularHistory's back end uses Django models to define the structure and behavio
 When we want to work with new types of information, we may have to create new models; when we want to add new fields (attributes) to existing structures, we have to modify the model classes. See [https://docs.djangoproject.com/en/3.1/#the-model-layer](https://docs.djangoproject.com/en/3.1/#the-model-layer).
 
 ### Django ORM
-ModularHistory's back end uses the Django ORM to interact with its PostgreSQL database.
-
-Resources:
+ModularHistory's back end uses the Django ORM to interact with its PostgreSQL database. Resources:
 * https://docs.djangoproject.com/en/3.1/topics/db/
 * https://www.fullstackpython.com/django-orm.html
 
@@ -86,21 +88,27 @@ Resources:
 [Django REST Framework](https://www.django-rest-framework.org/) is a library for building web APIs. We use DRF to build out the API that enables pages rendered by Next.JS to access ModularHistory's data.
 
 ## JavaScript
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
+JavaScript is the programming language of the web. It was created in the 1990s to enable web developers to embed executable code in web pages, so that web pages could do more than sit there, and to this day it is primarily a client-side language (meaning that it runs in users' browsers). JavaScript runs in every web browser, out of the box, and every interactive web page uses JavaScript. If you are new to JavaScript or want a refresher, take a look at the following resources:
+
+* https://www.w3schools.com/js/default.asp
+* https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
 
 ## Next.JS
-Next.JS is a [React](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#react) framework that provides several useful features, including client-side routing and server-side rendering, out of the box. If you are new to Next.JS, consider using the following resources to ramp up:
+Next.JS is a [React](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#react) framework that provides several useful features, including client-side routing and [server-side rendering](), out of the box. If you are new to Next.JS, first take a look at [React](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#react), then consider using the following resources to ramp up:
 
 * https://nextjs.org/docs/getting-started
 * https://nextjs.org/learn/basics/create-nextjs-app
 
 ## PostgreSQL
-[PostgreSQL](https://www.postgresql.org/), aka Postgres, is "the world's most advanced open-source relational database." Generally, we don't have to deal with Postgres directly; we use the [Django ORM](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#django-orm).
+[PostgreSQL](https://www.postgresql.org/), aka Postgres, is "the world's most advanced open-source relational database." 
+
+Generally, we don't have to deal with Postgres directly; we use the [Django ORM](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#django-orm).
 
 ## Python
 [Python](https://www.python.org/) is an object-oriented programming language that is designed to be easy to read and easy to learn. [Django](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#django), the web framework used for ModularHistory's back end, is a Python web framework. If you are new to Python, consider using the following resources to ramp up:
 
-* https://www.w3schools.com/python/
+* https://www.w3schools.com/python/python_intro.asp
 * https://docs.python.org/3/tutorial/
 
 ## React
