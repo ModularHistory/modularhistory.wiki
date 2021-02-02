@@ -3,6 +3,7 @@ This page introduces concepts and tools/technologies relevant to ModularHistory.
 ***
 - [Concepts](#concepts)
   * [API](#api)
+  * [Containers](#containers)
   * [Database](#database)
   * [Model-View-Controller (MVC) pattern](#model-view-controller--mvc--pattern)
     + [Models](#models)
@@ -16,6 +17,7 @@ This page introduces concepts and tools/technologies relevant to ModularHistory.
     + [Django models](#django-models)
     + [Django ORM](#django-orm)
     + [Django REST Framework (DRF)](#django-rest-framework--drf-)
+  # [Docker](#docker)
   * [JavaScript](#javascript)
   * [Next.JS](#nextjs)
   * [Nginx](#nginx)
@@ -36,6 +38,9 @@ An API defines the kinds of calls or requests that can be made from other applic
 One example of an API is the authentication API provided by Facebook, which enables any web application to allow users to sign in via Facebook. When a user attempts to sign in via Facebook, the web application sends a request to Facebook (using Facebook's API); Facebook authenticates the user; and Facebook sends back a JSON response (containing data like the authentication status, an access token, and an expiry time) to the web app, which then signs in the user. Incidentally, ModularHistory uses authentication APIs provided by Facebook, Twitter, and Google.
 
 ModularHistory's back-end Django application provides an API that enables ModularHistory's front-end Next.JS application to dynamically request data from it. When the back-end Django app receives a request through its API, it queries and/or modifies ModularHistory's database (based on the request parameters); serializes the resultant data (e.g., a list of historical occurrences) to JSON format; and sends the JSON response back to the front-end Next.JS application, which processes the JSON and uses it to render the page that is displayed to the end user.
+
+## Containers
+...
 
 ## Database
 A database is a persistent collection of structured data controlled by a database management system (DBMS). Databases can be [relational](https://en.wikipedia.org/wiki/Relational_database) (using SQL) or [non-relational](https://en.wikipedia.org/wiki/NoSQL) (NoSQL). ModularHistory uses a [PostgreSQL](https://www.postgresql.org/) relational database to store its collections of historical occurrences, quotes, sources, etc.
@@ -91,6 +96,9 @@ ModularHistory's back end uses the Django ORM to interact with its PostgreSQL da
 
 ### Django REST Framework (DRF)
 [Django REST Framework](https://www.django-rest-framework.org/) is a library for building web APIs. We use DRF to build out the API that enables pages rendered by Next.JS to access ModularHistory's data.
+
+## Docker
+...
 
 ## JavaScript
 JavaScript is the programming language of the web. It was created in the 1990s to enable web developers to embed executable code in web pages, so that web pages could do more than sit there, and to this day it is primarily a client-side language (meaning that it runs in users' browsers). JavaScript runs in every web browser, out of the box, and every interactive web page uses JavaScript. If you are new to JavaScript or want a refresher, take a look at the following resources:
