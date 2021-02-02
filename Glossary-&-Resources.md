@@ -79,7 +79,6 @@ Next.JS is a [React](https://github.com/ModularHistory/modularhistory/wiki/Gloss
 ## React
 [React](https://en.wikipedia.org/wiki/React_(web_framework)) is a JavaScript library for building user interfaces and/or reusable UI components. It is the basis of [Next.JS](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#nextjs), the framework that ModularHistory uses for its front end. If you are new to React, consider using the following resources to ramp up:
 
-Resources:
 * [https://en.wikipedia.org/wiki/React_(web_framework)](https://en.wikipedia.org/wiki/React_(web_framework))
 * [https://reactjs.org/docs/getting-started.html](https://reactjs.org/docs/getting-started.html)
 * Official tutorial: [https://reactjs.org/tutorial/tutorial.html](https://reactjs.org/tutorial/tutorial.html)
