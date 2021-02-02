@@ -45,25 +45,41 @@ ModularHistory was originally built as a pure Django web application. However, t
 If you are new to Django, consider completing the [official tutorial](https://docs.djangoproject.com/en/3.1/intro/tutorial01/) to get a feel for how the framework works.
 
 ### Django models
-https://docs.djangoproject.com/en/3.1/topics/db/
-https://docs.djangoproject.com/en/3.1/#the-model-layer
+ModularHistory's back end uses Django models to define the structure and behavior of objects like users, occurrences, quotes, sources, etc.
+When we want to work with new types of information, we may have to create new models; when we want to add new fields (attributes) to existing structures, we have to modify the model classes. See [https://docs.djangoproject.com/en/3.1/#the-model-layer](https://docs.djangoproject.com/en/3.1/#the-model-layer).
 
 ### Django ORM
-https://www.fullstackpython.com/django-orm.html
+ModularHistory's back end uses the Django ORM to interact with its PostgreSQL database.
 
-### Django REST Framework
-https://www.django-rest-framework.org/
+Resources:
+* https://docs.djangoproject.com/en/3.1/topics/db/
+* https://www.fullstackpython.com/django-orm.html
+
+### Django REST Framework (DRF)
+[Django REST Framework](https://www.django-rest-framework.org/) is a library for building web APIs. We use DRF to build out the API that enables pages rendered by Next.JS to access ModularHistory's data.
+
+## JavaScript
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
+
+## Next.JS
+Next.JS is a [React](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#react) framework that provides several useful features, including client-side routing and server-side rendering, out of the box. If you are new to Next.JS, consider using the following resources to ramp up:
+
+* https://nextjs.org/docs/getting-started
+* https://nextjs.org/learn/basics/create-nextjs-app
 
 ## PostgreSQL
 [PostgreSQL](https://www.postgresql.org/), aka Postgres, is "the world's most advanced open-source relational database." Generally, we don't have to deal with Postgres directly; we use the [Django ORM](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#django-orm).
 
 ## Python
-[Python](https://www.python.org/) is an object-oriented programming language. [Django](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#django), the web framework used for ModularHistory's back end, is a Python web framework.
+[Python](https://www.python.org/) is an object-oriented programming language that is designed to be easy to read and easy to learn. [Django](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#django), the web framework used for ModularHistory's back end, is a Python web framework. If you are new to Python, consider using the following resources to ramp up:
+
+* https://www.w3schools.com/python/
+* https://docs.python.org/3/tutorial/
 
 ## React
-Consider completing the [official tutorial](https://reactjs.org/tutorial/tutorial.html).
+[React](https://en.wikipedia.org/wiki/React_(web_framework)) is a JavaScript library for building user interfaces and/or reusable UI components. It is the basis of [Next.JS](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#nextjs), the framework that ModularHistory uses for its front end. If you are new to React, consider using the following resources to ramp up:
 
-## Next.JS
-NextJS is a React framework, so the syntax for everything is basically the same as vanilla React, but Next provides several useful features out of the box, including client-side routing and server-side rendering. I recommend completing their tutorial and then browsing the docs:
-https://nextjs.org/learn/basics/create-nextjs-app
-https://nextjs.org/docs/getting-started
+Resources:
+* [https://en.wikipedia.org/wiki/React_(web_framework)](https://en.wikipedia.org/wiki/React_(web_framework))
+* [https://reactjs.org/docs/getting-started.html](https://reactjs.org/docs/getting-started.html)
+* Official tutorial: [https://reactjs.org/tutorial/tutorial.html](https://reactjs.org/tutorial/tutorial.html)
