@@ -2,6 +2,27 @@ This page introduces concepts and tools/technologies relevant to ModularHistory.
 
 ***
 
+- [Concepts](#concepts)
+  * [Database](#database)
+  * [Model-View-Controller (MVC) pattern](#model-view-controller--mvc--pattern)
+    + [Models](#models)
+    + [Views](#views)
+    + [Controllers](#controllers)
+  * [Object Relation Mapping (ORM)](#object-relation-mapping--orm-)
+  * [Single Page Application (SPA)](#single-page-application--spa-)
+- [Tools & Technologies](#tools---technologies)
+  * [Django](#django)
+    + [Django models](#django-models)
+    + [Django ORM](#django-orm)
+    + [Django REST Framework (DRF)](#django-rest-framework--drf-)
+  * [JavaScript](#javascript)
+  * [Next.JS](#nextjs)
+  * [PostgreSQL](#postgresql)
+  * [Python](#python)
+  * [React](#react)
+
+***
+
 # Concepts
 
 ## Database
@@ -82,3 +103,7 @@ Next.JS is a [React](https://github.com/ModularHistory/modularhistory/wiki/Gloss
 * [https://en.wikipedia.org/wiki/React_(web_framework)](https://en.wikipedia.org/wiki/React_(web_framework))
 * [https://reactjs.org/docs/getting-started.html](https://reactjs.org/docs/getting-started.html)
 * Official tutorial: [https://reactjs.org/tutorial/tutorial.html](https://reactjs.org/tutorial/tutorial.html)
+
+***
+
+<small><i>Table of contents generated with <a href='http://ecotrust-canada.github.io/markdown-toc/'>markdown-toc</a></i></small>
