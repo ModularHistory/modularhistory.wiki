@@ -18,6 +18,7 @@ This page introduces concepts and tools/technologies relevant to ModularHistory.
     + [Django REST Framework (DRF)](#django-rest-framework--drf-)
   * [JavaScript](#javascript)
   * [Next.JS](#nextjs)
+  * [Nginx](#nginx)
   * [PostgreSQL](#postgresql)
   * [Python](#python)
   * [React](#react)
