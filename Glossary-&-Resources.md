@@ -11,17 +11,17 @@ A database is a persistent collection of structured data controlled by a databas
 [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) is a software design pattern that divides program logic into three interconnected elements: models, views, and controllers.
 
 ### Models
-Models define the program's data structure.
+Models are classes that control the structure and behavior of the objects the application works with (in ModularHistory's case, users, historical occurrences, quotes, sources, etc.) and the way those objects are stored in the database.
 
 ### Views
-Views define how information is represented to consumers, e.g., in HTML or JSON responses to users/clients. They can be thought of as response templates.
+Views define how information (typically contained in model instances) is presented to consumers, e.g., in HTML or JSON responses to users/clients. They can be thought of as response templates.
 
-Note: In the Django framework, views are referred to as "templates."
+**Note**: In the Django framework, views are referred to as "templates."
 
 ### Controllers
-Controllers handle the application logic; they accept input/requests, perform whatever processing is needed, and use views to render the response that is delivered to the user/client.
+Controllers handle the application logic; they accept input/requests from users/clients, perform whatever processing is needed, and use views to render the response that is delivered to the user/client.
 
-Note: In the Django framework, controllers are (somewhat confusingly) referred to as "views."
+**Note**: In the Django framework, controllers are (somewhat confusingly) referred to as "views."
 
 ## Object Relation Mapping (ORM)
 An ORM is simply a code library that enables us to interact with a relational database using familiar object-oriented code (e.g., Python) rather than SQL. For a more detailed explanation, see [https://www.fullstackpython.com/object-relational-mappers-orms.html](https://www.fullstackpython.com/object-relational-mappers-orms.html). Since ModularHistory's back end is powered by Django, our application code uses the [Django ORM](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#django-orm) to interact with ModularHistory's database. (So, we usually don't have to work with raw SQL.)
@@ -38,11 +38,9 @@ For a longer explanation of single-page applications vs. multiple-page applicati
 # Tools & Technologies
 
 ## Django
-[Django](https://www.djangoproject.com/) is a popular Python web development framework. Its [official documentation](https://www.djangoproject.com/start/) is excellent.
+[Django](https://www.djangoproject.com/) is a popular Python web development framework with excellent [official documentation](https://www.djangoproject.com/start/). Django follows [the MVC pattern](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#model-view-controller-mvc-pattern), although it uses slightly different terminology: in Django, views are referred to as "templates," and controllers are referred to as "views."
 
-Django follows [the MVC pattern](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#model-view-controller-mvc-pattern), although it uses slightly different terminology: in Django, views are referred to as "templates," and controllers are referred to as "views."
-
-ModularHistory's back end is built with Django.
+ModularHistory was originally built as a pure Django web application. However, to gain the UX benefits of an [SPA](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#single-page-application-spa) and support greater interactivity, ModularHistory is now being split into a back-end application powered by Django and a front-end application powered by [Next.JS](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#nextjs)/React. Many pages served by ModularHistory are still rendered entirely by Django, but eventually, most pages will be rendered by Next.JS. When a ModularHistory page is rendered by Next.JS, the page's JavaScript makes requests to ModularHistory's back-end API (powered by Django REST Framework) to retrieve and/or perform operations on the data.
 
 If you are new to Django, consider completing the [official tutorial](https://docs.djangoproject.com/en/3.1/intro/tutorial01/) to get a feel for how the framework works.
 
@@ -53,10 +51,11 @@ https://docs.djangoproject.com/en/3.1/#the-model-layer
 ### Django ORM
 https://www.fullstackpython.com/django-orm.html
 
-## PostgreSQL
-[PostgreSQL](https://www.postgresql.org/), aka Postgres, is "the world's most advanced open-source relational database."
+### Django REST Framework
+https://www.django-rest-framework.org/
 
-Generally, we don't have to deal with Postgres directly. We use the [Django ORM](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#django-orm).
+## PostgreSQL
+[PostgreSQL](https://www.postgresql.org/), aka Postgres, is "the world's most advanced open-source relational database." Generally, we don't have to deal with Postgres directly; we use the [Django ORM](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#django-orm).
 
 ## Python
 [Python](https://www.python.org/) is an object-oriented programming language. [Django](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#django), the web framework used for ModularHistory's back end, is a Python web framework.
