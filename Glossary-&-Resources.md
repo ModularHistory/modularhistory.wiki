@@ -17,7 +17,7 @@ This page introduces concepts and tools/technologies relevant to ModularHistory.
     + [Django models](#django-models)
     + [Django ORM](#django-orm)
     + [Django REST Framework (DRF)](#django-rest-framework--drf-)
-  # [Docker](#docker)
+  * [Docker](#docker)
   * [JavaScript](#javascript)
   * [Next.JS](#nextjs)
   * [Nginx](#nginx)
