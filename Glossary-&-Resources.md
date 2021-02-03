@@ -109,7 +109,7 @@ Docker is a set of tools/software for [containerizing](#containers) applications
 [Docker Compose](https://docs.docker.com/compose/) is a tool for running multiple containers together. See ModularHistory's [docker-compose.yml](https://github.com/ModularHistory/modularhistory/blob/main/docker-compose.yml).
 
 ## JavaScript
-JavaScript is the programming language of the web. It was created in the 1990s to enable web developers to embed executable code in web pages, so that web pages could do more than sit there, and to this day it is primarily a client-side language (meaning that it runs in users' browsers). JavaScript runs in every web browser, out of the box, and every interactive web page uses JavaScript. If you are new to JavaScript or want a refresher, take a look at the following resources:
+JavaScript is the programming language of the web. It is primarily intended for client-side execution: it runs in users' browsers. JavaScript runs in every web browser, out of the box. Every interactive web page uses JavaScript. If you are new to JavaScript or want a refresher, consider taking a look at the following resources:
 
 * https://www.w3schools.com/js/default.asp
 * https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript
