@@ -67,10 +67,10 @@ Controllers handle the application logic; they accept input/requests from users/
 **Note**: In the Django framework, controllers are (somewhat confusingly) referred to as "views."
 
 ## Object Relation Mapping (ORM)
-An ORM is simply a code library that enables us to interact with a relational database using familiar object-oriented code (e.g., Python) rather than SQL. For a more detailed explanation, see [https://www.fullstackpython.com/object-relational-mappers-orms.html](https://www.fullstackpython.com/object-relational-mappers-orms.html). Since ModularHistory's back end is powered by Django, our application code uses the [Django ORM](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#django-orm) to interact with ModularHistory's database. (So, we usually don't have to work with raw SQL.)
+An ORM is simply a code library that enables us to interact with a relational database using familiar object-oriented code (e.g., Python) rather than SQL. For a more detailed explanation, see [https://www.fullstackpython.com/object-relational-mappers-orms.html](https://www.fullstackpython.com/object-relational-mappers-orms.html). Since ModularHistory's back end is powered by Django, our application code uses the [Django ORM](#django-orm) to interact with ModularHistory's database. (So, we usually don't have to work with raw SQL.)
 
 ## Single Page Application (SPA)
-A [single-page application](https://en.wikipedia.org/wiki/Single-page_application) (SPA) dynamically rewrites a single web page with new content from the web server, rather than loading entirely new pages. This generally improves page-load times and makes the app feel more like a native app than a traditional website. Examples of SPAs include GitHub, Facebook, and Google Maps: when you click internal links in these web apps, they use JavaScript to request new content and load that content onto the existing page, rather than requesting entirely new pages. Front-end JavaScript frameworks such as [React](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#react) (which was developed by Facebook) are designed primarily to support single-page applications.
+A [single-page application](https://en.wikipedia.org/wiki/Single-page_application) (SPA) dynamically rewrites a single web page with new content from the web server, rather than loading entirely new pages. This generally improves page-load times and makes the app feel more like a native app than a traditional website. Examples of SPAs include GitHub, Facebook, and Google Maps: when you click internal links in these web apps, they use JavaScript to request new content and load that content onto the existing page, rather than requesting entirely new pages. Front-end JavaScript frameworks such as [React](#react) (which was developed by Facebook) are designed primarily to support single-page applications.
 
 ModularHistory is in the process of being converted from a multi-page application (using pages rendered by Django) to a single-page application (using a single page rendered by React/Next.JS, supported by a Django API).
 
@@ -84,9 +84,9 @@ See https://www.educative.io/edpresso/what-is-server-side-rendering.
 # Tools & Technologies
 
 ## Django
-[Django](https://www.djangoproject.com/) is a popular Python web development framework with excellent [official documentation](https://www.djangoproject.com/start/). Django follows [the MVC pattern](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#model-view-controller-mvc-pattern), although it uses slightly different terminology: in Django, views are referred to as "templates," and controllers are referred to as "views."
+[Django](https://www.djangoproject.com/) is a popular Python web development framework with excellent [official documentation](https://www.djangoproject.com/start/). Django follows [the MVC pattern](#model-view-controller-mvc-pattern), although it uses slightly different terminology: in Django, views are referred to as "templates," and controllers are referred to as "views."
 
-ModularHistory was originally built as a pure Django web application. However, to gain the UX benefits of an [SPA](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#single-page-application-spa) and support greater interactivity, ModularHistory is now being split into a back-end application powered by Django and a front-end application powered by [Next.JS](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#nextjs)/React. Many pages served by ModularHistory are still rendered entirely by Django, but eventually, most pages will be rendered by Next.JS. When a ModularHistory page is rendered by Next.JS, the page's JavaScript makes requests to ModularHistory's back-end API (powered by Django REST Framework) to retrieve and/or perform operations on the data.
+ModularHistory was originally built as a pure Django web application. However, to gain the UX benefits of an [SPA](#single-page-application-spa) and support greater interactivity, ModularHistory is now being split into a back-end application powered by Django and a front-end application powered by [Next.JS](#nextjs)/React. Many pages served by ModularHistory are still rendered entirely by Django, but eventually, most pages will be rendered by Next.JS. When a ModularHistory page is rendered by Next.JS, the page's JavaScript makes requests to ModularHistory's back-end API (powered by Django REST Framework) to retrieve and/or perform operations on the data.
 
 If you are new to Django, consider completing the [official tutorial](https://docs.djangoproject.com/en/3.1/intro/tutorial01/) to get a feel for how the framework works.
 
@@ -116,7 +116,7 @@ JavaScript is the programming language of the web. It is primarily intended for 
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
 
 ## Next.JS
-Next.JS is a [React](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#react) framework that provides several useful features, including client-side routing and [server-side rendering](), out of the box. If you are new to Next.JS, first take a look at [React](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#react), then consider using the following resources to ramp up:
+Next.JS is a [React](#react) framework that provides several useful features, including client-side routing and [server-side rendering](), out of the box. If you are new to Next.JS, first take a look at [React](#react), then consider using the following resources to ramp up:
 
 * https://nextjs.org/docs/getting-started
 * https://nextjs.org/learn/basics/create-nextjs-app
@@ -131,16 +131,16 @@ Nginx configuration files for ModularHistory's development and production enviro
 ## PostgreSQL
 [PostgreSQL](https://www.postgresql.org/), aka Postgres, is "the world's most advanced open-source relational database." 
 
-Generally, we don't have to deal with Postgres directly; we use the [Django ORM](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#django-orm).
+Generally, we don't have to deal with Postgres directly; we use the [Django ORM](#django-orm).
 
 ## Python
-[Python](https://www.python.org/) is an object-oriented programming language that is designed to be easy to read and easy to learn. [Django](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#django), the web framework used for ModularHistory's back end, is a Python web framework. If you are new to Python, consider using the following resources to ramp up:
+[Python](https://www.python.org/) is an object-oriented programming language that is designed to be easy to read and easy to learn. [Django](#django), the web framework used for ModularHistory's back end, is a Python web framework. If you are new to Python, consider using the following resources to ramp up:
 
 * https://www.w3schools.com/python/python_intro.asp
 * https://docs.python.org/3/tutorial/
 
 ## React
-[React](https://en.wikipedia.org/wiki/React_(web_framework)) is a JavaScript library for building user interfaces and/or reusable UI components. It is the basis of [Next.JS](https://github.com/ModularHistory/modularhistory/wiki/Glossary-%26-Resources/_edit#nextjs), the framework that ModularHistory uses for its front end. If you are new to React, consider using the following resources to ramp up:
+[React](https://en.wikipedia.org/wiki/React_(web_framework)) is a JavaScript library for building user interfaces and/or reusable UI components. It is the basis of [Next.JS](#nextjs), the framework that ModularHistory uses for its front end. If you are new to React, consider using the following resources to ramp up:
 
 * [https://en.wikipedia.org/wiki/React_(web_framework)](https://en.wikipedia.org/wiki/React_(web_framework))
 * [https://reactjs.org/docs/getting-started.html](https://reactjs.org/docs/getting-started.html)
