@@ -31,9 +31,7 @@ This page introduces concepts and tools/technologies relevant to ModularHistory.
 # Concepts
 
 ## API
-An API, or Application Program Interface, is (conceptually) code that enables an application to respond to requests from other applications. In the context of web applications, an API could allow a web app to accept an HTTP request from another application, process the request, and send back data as a response (typically in JSON format). 
-
-An API defines the kinds of calls or requests that can be made from other applications, the data formats that should be used in requests (to the API provider), and the data formats that should be expected in responses (from the API provider). 
+An API, or Application Program Interface, is (conceptually) code that enables an application to respond to requests from other applications. An API defines the kinds of calls or requests that can be made from other applications, the data formats that should be used in requests (to the API provider), and the data formats that should be expected in responses (from the API provider). In the context of web apps, an API could allow a web app to accept an HTTP request from another application, process the request, and send back data as a response (typically in JSON format). 
 
 One example of an API is the authentication API provided by Facebook, which enables any web application to allow users to sign in via Facebook. When a user attempts to sign in via Facebook, the web application sends a request to Facebook (using Facebook's API); Facebook authenticates the user; and Facebook sends back a JSON response (containing data like the authentication status, an access token, and an expiry time) to the web app, which then signs in the user. Incidentally, ModularHistory uses authentication APIs provided by Facebook, Twitter, and Google.
 
