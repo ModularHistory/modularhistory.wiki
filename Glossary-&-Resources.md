@@ -45,7 +45,7 @@ A container packages up an application's code with all of its software dependenc
 Containerization tools/softwares include [Docker](#docker) (used by ModularHistory) and LXC (also used by ModularHistory), among others. 
 In the case of Docker, each container is based on an "image": a lightweight, standalone, executable, [immutable](https://phoenixnap.com/kb/docker-image-vs-container#:~:text=A%20Docker%20image%20is%20an,sometimes%20referred%20to%20as%20snapshots.&text=A%20container%20is%2C%20ultimately%2C%20just%20a%20running%20image.) package of software that includes everything needed to run an application: code, runtime, system tools, system libraries, and settings. An image becomes a container at runtime (i.e., when the image is run). 
 
-ModularHistory uses containers for everything: our web server, Django application, Next.JS application, PostgreSQL database, Redis cache, etc. are all containerized.
+ModularHistory uses containers for everything. Our web server, Django application, Next.JS application, PostgreSQL database, Redis cache, etc. are all containerized.
 
 ## Database
 A database is a persistent collection of structured data controlled by a database management system (DBMS). Databases can be [relational](https://en.wikipedia.org/wiki/Relational_database) (using SQL) or [non-relational](https://en.wikipedia.org/wiki/NoSQL) (NoSQL). ModularHistory uses a [PostgreSQL](https://www.postgresql.org/) relational database to store its collections of historical occurrences, quotes, sources, etc.
@@ -103,7 +103,10 @@ ModularHistory's back end uses the Django ORM to interact with its PostgreSQL da
 [Django REST Framework](https://www.django-rest-framework.org/) is a library for building web APIs. We use DRF to build out the API that enables pages rendered by Next.JS to access ModularHistory's data.
 
 ## Docker
-...
+Docker is a set of tools/software for [containerizing](#containers) applications. ModularHistory's Next.JS application and Django application run in Docker containers based on [Dockerfile.react](https://github.com/ModularHistory/modularhistory/blob/main/Dockerfile.react) and [Dockerfile.django](https://github.com/ModularHistory/modularhistory/blob/main/Dockerfile.django), respectively. All of the services that support the back end (PostgreSQL database, Redis cache, etc.) run in containers based on public images.
+
+### Docker Compose
+[Docker Compose](https://docs.docker.com/compose/) is a tool for running multiple containers together. See ModularHistory's [docker-compose.yml](https://github.com/ModularHistory/modularhistory/blob/main/docker-compose.yml).
 
 ## JavaScript
 JavaScript is the programming language of the web. It was created in the 1990s to enable web developers to embed executable code in web pages, so that web pages could do more than sit there, and to this day it is primarily a client-side language (meaning that it runs in users' browsers). JavaScript runs in every web browser, out of the box, and every interactive web page uses JavaScript. If you are new to JavaScript or want a refresher, take a look at the following resources:
