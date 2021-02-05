@@ -1,6 +1,8 @@
 # Mission
 ModularHistory's mission and purpose is to help people to learn about and understand history, view current events in their historical context, avoid errors of the past, and contribute to the future. To accomplish this purpose, our volunteers gather and organize historical information regarding the patterns of human moral, intellectual, and religious progress, highlighting the roles and contributions of scientists, scholars, philosophers, and religious leaders; gather and transcribe the contents of historical documents; contribute to our database of modularized historical information (historical occurrences, quotes, entities, sources, and related data); and make all gathered information accessible at ModularHistory.com.
 
+ModularHistory is a 501(c)(3) nonprofit organization.
+
 # Tech Stack
 ModularHistory.com is a web application built with a tech stack including [Django](https://www.djangoproject.com/), [Next.js](https://nextjs.org/docs), [PostgreSQL](https://www.postgresql.org/), [Nginx](https://www.nginx.com/), and [Docker](https://www.docker.com/).
 
