@@ -1,6 +1,6 @@
 # Prereqs
 
-* **Windows users only**: [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+* **Windows users only**: [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10), with WSL 2 and Ubuntu 18.04
 * [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/)
 * A [GitHub Personal Access Token](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token) with `repo` and `workflow` permissions
 
