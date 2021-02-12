@@ -1,7 +1,16 @@
 # Prereqs
+## MacOS prereqs
+* [Docker Desktop for Mac](https://docs.docker.com/docker-for-mac/install/)
+* [Universal prereqs](#universal-prereqs)
 
-* **Windows users only**: [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10), with WSL 2 and Ubuntu 18.04
-* [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/)
+## Windows prereqs
+* [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10) _with WSL 2 and Ubuntu 18.04_. **Note**: _All  software installations other than Docker must be made within this Linux subsystem._ Applications that run on Linux in production (like ModularHistory.com) cannot be reliably developed on Windows, because key software (including Python) behaves differently on Windows vs. Unix-based operating systems. Windows Subsystem for Linux solves this problem by allowing developers to work with a Linux environment (without requiring a virtual machine). To install software within the Linux subsystem:
+  1. Open the "Ubuntu 18.04 LTS" app. (This opens a terminal within the subsystem.)
+  2. In the Ubuntu terminal, run the command to install the software.
+* [Docker Desktop for Windows](https://docs.docker.com/docker-for-windows/install/)
+* [Universal prereqs](#universal-prereqs)
+
+## Universal prereqs
 * A [GitHub Personal Access Token](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token) with `repo` and `workflow` permissions
 
 # Recommendations
