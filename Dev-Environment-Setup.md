@@ -1,7 +1,6 @@
 # Prereqs
 ## MacOS prereqs
 * [Docker Desktop for Mac](https://docs.docker.com/docker-for-mac/install/)
-* Python 3.7+ (https://docs.python-guide.org/starting/install3/osx/)
 * [Universal prereqs](#universal-prereqs)
 
 ## Windows prereqs
