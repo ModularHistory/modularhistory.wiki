@@ -11,7 +11,7 @@
         <a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank">Windows Subsystem for Linux</a> <i>with WSL 2 and Ubuntu 18.04</i>. <em>Note</em>: <i>All  software installations other than Docker must be made within this Linux subsystem.</i> Applications that run on Linux in production (like ModularHistory.com) cannot be reliably developed on Windows, because key software (including Python) behaves differently on Windows vs. Unix-based operating systems. Windows Subsystem for Linux solves this problem by allowing developers to work with a Linux environment (without requiring a virtual machine). To install software within the Linux subsystem, use <a href="https://www.microsoft.com/store/productId/9N0DX20HK701" target="_blank">Windows Terminal</a> to open a shell in your Linux subsystem, then run the command that installs the software (for Ubuntu or bashonwindows).
       </li>
       <li>
-        <a href="https://docs.docker.com/docker-for-windows/install/" target="_blank">Docker Desktop for Windows</a>, with <a href="https://docs.docker.com/docker-for-windows/wsl/" target="_blank">WSL integration</a> activated
+        <a href="https://docs.docker.com/docker-for-windows/install/" target="_blank">Docker Desktop for Windows</a>, with <a href="https://docs.docker.com/docker-for-windows/wsl/#install" target="_blank">WSL integration</a>
       </li>
       <li>
         <a href="https://www.microsoft.com/store/productId/9N0DX20HK701" target="_blank">Windows Terminal</a>. <em>Note</em>: To use Windows Terminal to open a shell in your Linux subsystem, click the caret and select Ubuntu 18.04, as shown below:
