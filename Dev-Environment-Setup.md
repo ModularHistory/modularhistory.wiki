@@ -38,7 +38,6 @@
    ```
    bash setup.sh
    ```
-   If the script fails (without providing instructions on how to proceed), please [report the issue](https://github.com/ModularHistory/modularhistory/issues).
 3. Seed your dev environment with media files, a .env file, and a db init script.
    ```
    docker-compose run django poetry run invoke seed --remote
@@ -51,3 +50,6 @@
    ```
    docker-compose logs -f
    ```
+
+## Troubleshooting
+If the setup script fails (and doesn't provide instructions on how to proceed), please [report the issue](https://github.com/ModularHistory/modularhistory/issues).
