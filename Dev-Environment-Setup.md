@@ -30,14 +30,13 @@
 * **Recommended**: [Visual Studio Code](https://code.visualstudio.com/) IDE
 
 # Setup steps
-1. Clone the modularhistory repository.
+1. Clone the modularhistory repo and enter the project directory.
    ```
-   git clone https://github.com/ModularHistory/modularhistory.git
+   git clone https://github.com/ModularHistory/modularhistory.git && cd modularhistory
    ```
 2. Run ModularHistory's setup script with `bash`.
-   
    ```
-   cd modularhistory && bash setup.sh
+   bash setup.sh
    ```
    If the script fails (without providing instructions on how to proceed), please [report the issue](https://github.com/ModularHistory/modularhistory/issues).
 3. Seed your dev environment with media files, a .env file, and a db init script.
