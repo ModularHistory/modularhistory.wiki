@@ -1,14 +1,14 @@
 # Prereqs
 ## MacOS prereqs
 * [Docker Desktop for Mac](https://docs.docker.com/docker-for-mac/install/)
-* [Universal prereqs](#universal-prereqs)
+* [universal prereqs](#universal-prereqs)
 
 ## Windows prereqs
 <details>
   <summary>Click to expand</summary>
     <ul>
       <li>
-        <a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank">Windows Subsystem for Linux</a> <i>with WSL 2 and Ubuntu 18.04</i>. <strong>Note</strong>: <i>All  software installations other than Docker must be made within this Linux subsystem.</i> Applications that run on Linux in production (like ModularHistory.com) cannot be reliably developed on Windows, because key software (including Python) behaves differently on Windows vs. Unix-based operating systems. Windows Subsystem for Linux solves this problem. To install software within the Linux subsystem, use <a href="https://www.microsoft.com/store/productId/9N0DX20HK701" target="_blank">Windows Terminal</a> to open a shell in your Linux subsystem, then run the command that installs the software (for Ubuntu or bashonwindows).
+        <a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank">Windows Subsystem for Linux</a> <i>with WSL 2 and Ubuntu 18.04</i>. <strong>Note</strong>: <i>All  software installations other than Docker must be made within this Linux subsystem.</i> Applications that run on Linux in production (like ModularHistory.com) cannot be reliably developed on Windows, because key software (including Python) behaves differently on Windows vs. Unix-based operating systems. Windows Subsystem for Linux solves this problem.
       </li>
       <li>
         <a href="https://docs.docker.com/docker-for-windows/install/" target="_blank">Docker Desktop for Windows</a>, with <a href="https://docs.docker.com/docker-for-windows/wsl/#install" target="_blank">WSL integration</a>
@@ -18,7 +18,7 @@
   <img src="https://user-images.githubusercontent.com/25336795/107825095-60d2f900-6d37-11eb-9ac7-6e2f2bc37240.PNG" />
       </li>
       <li>
-        <a href="#universal-prereqs">Universal prereqs</a>
+        <a href="#universal-prereqs">universal prereqs</a>
       </li>
 </details>
 
@@ -40,7 +40,7 @@
    ```
 3. Seed your dev environment with media files, a .env file, and a db init script.
    ```
-   docker-compose run django poetry run invoke seed --remote
+   poetry run invoke seed --remote
    ```
 4. Spin everything up.
    ```
