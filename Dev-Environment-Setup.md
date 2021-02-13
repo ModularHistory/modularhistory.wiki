@@ -8,7 +8,7 @@
   <summary>Click to expand</summary>
     <ul>
       <li>
-        <a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank">Windows Subsystem for Linux</a> <i>with WSL 2 and Ubuntu 18.04</i>. <em>Note</em>: <i>All  software installations other than Docker must be made within this Linux subsystem.</i> Applications that run on Linux in production (like ModularHistory.com) cannot be reliably developed on Windows, because key software (including Python) behaves differently on Windows vs. Unix-based operating systems. Windows Subsystem for Linux solves this problem by allowing developers to work with a Linux environment (without requiring a virtual machine). To install software within the Linux subsystem, use <a href="https://www.microsoft.com/store/productId/9N0DX20HK701" target="_blank">Windows Terminal</a> to open a shell in your Linux subsystem, then run the command that installs the software (for Ubuntu or bashonwindows).
+        <a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank">Windows Subsystem for Linux</a> <i>with WSL 2 and Ubuntu 18.04</i>. <em>Note</em>: <i>All  software installations other than Docker must be made within this Linux subsystem.</i> Applications that run on Linux in production (like ModularHistory.com) cannot be reliably developed on Windows, because key software (including Python) behaves differently on Windows vs. Unix-based operating systems. Windows Subsystem for Linux solves this problem. To install software within the Linux subsystem, use <a href="https://www.microsoft.com/store/productId/9N0DX20HK701" target="_blank">Windows Terminal</a> to open a shell in your Linux subsystem, then run the command that installs the software (for Ubuntu or bashonwindows).
       </li>
       <li>
         <a href="https://docs.docker.com/docker-for-windows/install/" target="_blank">Docker Desktop for Windows</a>, with <a href="https://docs.docker.com/docker-for-windows/wsl/#install" target="_blank">WSL integration</a>
@@ -23,6 +23,9 @@
 </details>
 
 ## Universal prereqs
+* [Python 3.7+](https://docs.python-guide.org/starting/installation/)
+* [pyenv](https://github.com/pyenv/pyenv-installer)
+* [poetry](https://python-poetry.org/docs/#osx-linux-bashonwindows-install-instructions)
 * A [GitHub Personal Access Token](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token) with `repo` and `workflow` permissions
 * **Recommended**: [Visual Studio Code](https://code.visualstudio.com/) IDE
 
