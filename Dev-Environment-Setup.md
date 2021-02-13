@@ -34,11 +34,10 @@
    ```
    git clone https://github.com/ModularHistory/modularhistory.git
    ```
-2. Run ModularHistory's setup script. 
+2. Run ModularHistory's setup script with `bash`.
    
-   **Windows users must use the Bash shell available through [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10)**.
    ```
-   cd modularhistory && ./setup.sh
+   cd modularhistory && bash setup.sh
    ```
    If the script fails (without providing instructions on how to proceed), please [report the issue](https://github.com/ModularHistory/modularhistory/issues).
 3. Seed your dev environment with media files, a .env file, and a db init script.
