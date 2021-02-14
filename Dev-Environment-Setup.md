@@ -44,7 +44,7 @@
    ```
 4. Spin everything up.
    ```
-   docker-compose up -d --build dev
+   docker-compose up -d dev
    ```
 5. Watch the container logs to make sure things are healthy.
    ```
