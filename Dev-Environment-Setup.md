@@ -40,32 +40,29 @@
 1. Open `bash`.
    * On Windows, open the Ubuntu 18.04 LTS app.
    * On MacOS or Linux, open the Terminal app (or your terminal application of choice, e.g., iTerm).
-2. Navigate to the directory that will contain your copy of the modularhistory project. **Note**: Windows users might want to use a directory in the mounted Windows filesystem (e.g., `/mnt/c/Users/$USER`) so that the project can be easily opened in an IDE like [Visual Studio Code](https://code.visualstudio.com/) or [PyCharm](https://www.jetbrains.com/pycharm/).
+2. `cd` to the directory that will contain your copy of the modularhistory project. **Note**: Windows users might want to use a directory in the mounted Windows filesystem (e.g., `/mnt/c/Users/$USER`) so that the project can be easily opened in an IDE like [Visual Studio Code](https://code.visualstudio.com/) or [PyCharm](https://www.jetbrains.com/pycharm/).
 
-   ```
-   cd ~
-   ``` 
-2. Clone the modularhistory repo and enter the project directory.
+3. Clone the modularhistory repo and enter the project directory.
 
    ```
    git clone https://github.com/ModularHistory/modularhistory.git && cd modularhistory
    ```
-3. Run ModularHistory's setup script with `bash`.
+4. Run ModularHistory's setup script (using a bash subshell). **Warning**: This could take a while to complete. For the most part, you can leave it running without paying attention to it; however, it may prompt for your password a couple times in order to install packages that require root access.
 
    ```
    bash setup.sh
    ```
-4. Seed your dev environment with media files, a .env file, and a db init script.
+5. Seed your dev environment with media files, a .env file, and a db init script.
 
    ```
    poetry run invoke seed --remote
    ```
-5. Spin everything up.
+6. Spin everything up.
 
    ```
    docker-compose up -d dev
    ```
-6. Watch the container logs to make sure things are healthy.
+7. Watch the container logs to make sure things are healthy.
 
    ```
    docker-compose logs -f
