@@ -37,23 +37,36 @@
 * **Recommended**: [Visual Studio Code](https://code.visualstudio.com/) IDE
 
 # Setup steps
-1. Clone the modularhistory repo and enter the project directory.
+1. Open `bash`.
+   * On Windows, open the Ubuntu 18.04 LTS app.
+   * On MacOS or Linux, open the Terminal app (or your terminal application of choice, e.g., iTerm).
+2. Navigate to the directory that will contain your copy of the modularhistory project. **Note**: Windows users might want to use a directory in the mounted Windows filesystem (e.g., `/mnt/c/Users/$USER`) so that the project can be easily opened in an IDE.
+
+   ```
+   cd ~
+   ``` 
+2. Clone the modularhistory repo and enter the project directory.
+
    ```
    git clone https://github.com/ModularHistory/modularhistory.git && cd modularhistory
    ```
-2. Run ModularHistory's setup script with `bash`.
+3. Run ModularHistory's setup script with `bash`.
+
    ```
    bash setup.sh
    ```
-3. Seed your dev environment with media files, a .env file, and a db init script.
+4. Seed your dev environment with media files, a .env file, and a db init script.
+
    ```
    poetry run invoke seed --remote
    ```
-4. Spin everything up.
+5. Spin everything up.
+
    ```
    docker-compose up -d dev
    ```
-5. Watch the container logs to make sure things are healthy.
+6. Watch the container logs to make sure things are healthy.
+
    ```
    docker-compose logs -f
    ```
