@@ -40,7 +40,7 @@
 1. Open `bash`.
    * On Windows, open the Ubuntu 18.04 LTS app.
    * On MacOS or Linux, open the Terminal app (or your terminal application of choice, e.g., iTerm).
-2. Navigate to the directory that will contain your copy of the modularhistory project. **Note**: Windows users might want to use a directory in the mounted Windows filesystem (e.g., `/mnt/c/Users/$USER`) so that the project can be easily opened in an IDE.
+2. Navigate to the directory that will contain your copy of the modularhistory project. **Note**: Windows users might want to use a directory in the mounted Windows filesystem (e.g., `/mnt/c/Users/$USER`) so that the project can be easily opened in an IDE like [Visual Studio Code](https://code.visualstudio.com/) or [PyCharm](https://www.jetbrains.com/pycharm/).
 
    ```
    cd ~
