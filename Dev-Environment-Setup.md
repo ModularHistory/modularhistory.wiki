@@ -24,8 +24,6 @@
 
 ## Universal prereqs
 * [Python 3.7+](https://docs.python-guide.org/starting/installation/)
-* [pyenv](https://github.com/pyenv/pyenv-installer)
-* [poetry](https://python-poetry.org/docs/#osx-linux-bashonwindows-install-instructions)
 * A [GitHub Personal Access Token](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token) with `repo` and `workflow` permissions
 * **Recommended**: [Visual Studio Code](https://code.visualstudio.com/) IDE
 
