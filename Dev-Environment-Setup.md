@@ -14,7 +14,7 @@
         <a href="https://docs.docker.com/docker-for-windows/install/" target="_blank">Docker Desktop for Windows</a>, with <a href="https://docs.docker.com/docker-for-windows/wsl/#install" target="_blank">WSL integration</a>
       </li>
       <li>
-        <a href="https://www.microsoft.com/store/productId/9N0DX20HK701" target="_blank">Windows Terminal</a>. <strong>Note</strong>: To use Windows Terminal to open a shell in your Linux subsystem, click the caret and select Ubuntu 18.04, as shown below:
+        <strong>Recommended</strong>: <a href="https://www.microsoft.com/store/productId/9N0DX20HK701" target="_blank">Windows Terminal</a>. <strong>Note</strong>: To use Windows Terminal to open a shell in your Linux subsystem, click the caret and select Ubuntu 18.04, as shown below:
   <img src="https://user-images.githubusercontent.com/25336795/107825095-60d2f900-6d37-11eb-9ac7-6e2f2bc37240.PNG" />
       </li>
       <li>
