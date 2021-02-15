@@ -1,7 +1,16 @@
 # Prereqs
 ## MacOS prereqs
-* [Docker Desktop for Mac](https://docs.docker.com/docker-for-mac/install/)
-* [universal prereqs](#universal-prereqs)
+<details>
+  <summary>Click to expand</summary>
+    <ul>
+      <li>
+        <a href="https://docs.docker.com/docker-for-mac/install/">Docker Desktop for Mac</a>
+      </li>
+      <li>
+        <a href="#universal-prereqs">universal prereqs</a>
+      </li>
+    </ul>
+</details>
 
 ## Windows prereqs
 <details>
