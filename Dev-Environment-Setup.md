@@ -32,7 +32,6 @@
 </details>
 
 ## Universal prereqs
-* A [GitHub Personal Access Token](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token) with `repo` and `workflow` permissions
 * **Recommended**: [Visual Studio Code](https://code.visualstudio.com/) IDE
 
 # Setup steps
