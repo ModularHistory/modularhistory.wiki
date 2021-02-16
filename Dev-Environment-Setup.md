@@ -17,20 +17,39 @@
   <summary>Click to expand</summary>
     <ul>
       <li>
-        <a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank">Windows Subsystem for Linux</a> with <strong>WSL 2</strong> and <strong>Ubuntu 18.04</strong>. All  software installations other than Docker must be made within this Linux subsystem.\*
+        <a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank">Windows Subsystem for Linux</a> with <u><strong>WSL 2</strong></u> and <u><strong>Ubuntu 18.04</strong></u>. All  software installations other than Docker must be made within this Linux subsystem.*
       </li>
       <li>
-        <a href="https://docs.docker.com/docker-for-windows/install/" target="_blank">Docker Desktop for Windows</a>, with <a href="https://docs.docker.com/docker-for-windows/wsl/#install" target="_blank">WSL integration</a>
+        <a href="https://docs.docker.com/docker-for-windows/install/" target="_blank">Docker Desktop for Windows</a>
       </li>
       <li>
-        <strong>Recommended</strong>: <a href="https://www.microsoft.com/store/productId/9N0DX20HK701" target="_blank">Windows Terminal</a>. <strong>Note</strong>: To use Windows Terminal to open a shell in your Linux subsystem, click the caret and select Ubuntu 18.04, as shown below:
-  <img src="https://user-images.githubusercontent.com/25336795/107825095-60d2f900-6d37-11eb-9ac7-6e2f2bc37240.PNG" />
+        <a href="https://docs.docker.com/docker-for-windows/wsl/#install" target="_blank">WSL integration</a> to allow executing Docker commands within your Linux subsystem
+        <img src="https://user-images.githubusercontent.com/25336795/108016335-1f587d00-6fc7-11eb-8c34-b149700cfd04.png" />
+      </li>
+      <li>
+        <details>
+        <summary>
+          <strong>Recommended</strong>: <a href="https://www.microsoft.com/store/productId/9N0DX20HK701" target="_blank">Windows Terminal</a>, with the default shell set to Ubuntu-18.04.
+        </summary>
+        <ul>
+          <li>
+            To make Ubuntu-18.04 the default shell for Windows Terminal, click Settings, as shown below:
+            <img src="https://user-images.githubusercontent.com/25336795/108099834-f4f3d780-7039-11eb-8fef-517aafb8b331.PNG" style="max-width: 750px; display: block;" />
+            Then, in the settings.json file, replace the "defaultProfile" value with the guid of Windows.Terminal.Wsl, as shown below:
+            <img src="https://user-images.githubusercontent.com/25336795/108099846-f9b88b80-7039-11eb-86df-7b72591dd987.PNG" style="max-width: 750px; display: block;" />
+          </li>
+          <li>
+            Alternatively, to open a shell in your Linux subsystem without making WSL the default shell, just click the caret and select Ubuntu 18.04, as shown below:
+  <img src="https://user-images.githubusercontent.com/25336795/107825095-60d2f900-6d37-11eb-9ac7-6e2f2bc37240.PNG" style="max-width: 750px; display: block;" />
+          </li>
+        </ul>
+        </details>
       </li>
       <li>
         <a href="#universal-prereqs">universal prereqs</a>
       </li>
     </ul>
-  \* Applications that run on Linux in production (like ModularHistory.com) cannot be reliably developed on Windows, because key software (including Python) behaves differently on Windows vs. Unix-based operating systems. Windows Subsystem for Linux solves this problem.
+  * Applications that run on Linux in production (like ModularHistory.com) cannot be reliably developed on Windows, because key software (including Python) behaves differently on Windows vs. Unix-based operating systems. Windows Subsystem for Linux solves this problem.
 </details>
 
 ## Universal prereqs
