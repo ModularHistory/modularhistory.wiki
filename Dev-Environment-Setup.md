@@ -59,7 +59,7 @@
 2. Using the command below, clone the modularhistory repo _into the home directory_ and enter the project directory.
 
    ```
-   git clone https://github.com/ModularHistory/modularhistory.git ~ && cd ~/modularhistory
+   cd ~ && git clone https://github.com/ModularHistory/modularhistory.git && cd ~/modularhistory
    ```
 3. Run ModularHistory's setup script (using a bash subshell). **Warning**: This could take a while to complete. For the most part, you can leave it running without paying attention to it; however, it may prompt for your password a couple times in order to install packages that require root access.
 
