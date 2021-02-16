@@ -72,17 +72,12 @@
    ```
    bash setup.sh
    ```
-5. Spin everything up.
-
-   ```
-   docker-compose up -d dev
-   ```
-6. Watch the container logs to make sure things are healthy.
+5. Watch the container logs to make sure things are healthy.
 
    ```
    docker-compose logs -f
    ```
-7. Open the project in Visual Studio Code.
+6. Open the project in Visual Studio Code.
 
    ```
    code .
