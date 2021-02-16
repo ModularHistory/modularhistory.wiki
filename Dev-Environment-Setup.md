@@ -17,7 +17,10 @@
   <summary>Click to expand</summary>
     <ul>
       <li>
-        <a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank">Windows Subsystem for Linux</a> with <u><strong>WSL 2</strong></u> and <u><strong>Ubuntu 18.04</strong></u>. All  software installations other than Docker must be made within this Linux subsystem.*
+        <a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank">Windows Subsystem for Linux</a> with <u><strong>WSL 2</strong></u> and <u><strong>Ubuntu 18.04</strong></u>.
+        <ul>
+          <li>All  software installations other than Docker must be made within this Linux subsystem.*</li>
+        </ul>
       </li>
       <li>
         <a href="https://docs.docker.com/docker-for-windows/install/" target="_blank">Docker Desktop for Windows</a>
