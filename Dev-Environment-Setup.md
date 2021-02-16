@@ -50,17 +50,12 @@
    ```
    bash setup.sh
    ```
-5. Seed your dev environment with media files, a .env file, and a db init script.
-
-   ```
-   poetry run invoke seed --remote
-   ```
-6. Spin everything up.
+5. Spin everything up.
 
    ```
    docker-compose up -d dev
    ```
-7. Watch the container logs to make sure things are healthy.
+6. Watch the container logs to make sure things are healthy.
 
    ```
    docker-compose logs -f
