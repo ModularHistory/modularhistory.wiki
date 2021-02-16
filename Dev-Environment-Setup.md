@@ -24,7 +24,7 @@
       </li>
       <li>
         <a href="https://docs.docker.com/docker-for-windows/wsl/#install" target="_blank">WSL integration</a> to allow executing Docker commands within your Linux subsystem
-        <img src="https://user-images.githubusercontent.com/25336795/108016335-1f587d00-6fc7-11eb-8c34-b149700cfd04.png" style="max-width: 500px; display: block;" />
+        <div><img src="https://user-images.githubusercontent.com/25336795/108016335-1f587d00-6fc7-11eb-8c34-b149700cfd04.png" width="500px" /></div>
       </li>
       <li>
         <details>
@@ -34,13 +34,13 @@
         <ul>
           <li>
             To make Ubuntu-18.04 the default shell for Windows Terminal, click Settings, as shown below:
-            <img src="https://user-images.githubusercontent.com/25336795/108099834-f4f3d780-7039-11eb-8fef-517aafb8b331.PNG" style="max-width: 750px; display: block;" />
+            <div><img src="https://user-images.githubusercontent.com/25336795/108099834-f4f3d780-7039-11eb-8fef-517aafb8b331.PNG" width="750px" /></div>
             Then, in the settings.json file, replace the "defaultProfile" value with the guid of Windows.Terminal.Wsl, as shown below:
-            <img src="https://user-images.githubusercontent.com/25336795/108099846-f9b88b80-7039-11eb-86df-7b72591dd987.PNG" style="max-width: 750px; display: block;" />
+            <div><img src="https://user-images.githubusercontent.com/25336795/108099846-f9b88b80-7039-11eb-86df-7b72591dd987.PNG" width="750px" /></div>
           </li>
           <li>
             Alternatively, to open a shell in your Linux subsystem without making WSL the default shell, just click the caret and select Ubuntu 18.04, as shown below:
-  <img src="https://user-images.githubusercontent.com/25336795/107825095-60d2f900-6d37-11eb-9ac7-6e2f2bc37240.PNG" style="max-width: 750px; display: block;" />
+  <div><img src="https://user-images.githubusercontent.com/25336795/107825095-60d2f900-6d37-11eb-9ac7-6e2f2bc37240.PNG" width="750px" /></div>
           </li>
         </ul>
         </details>
