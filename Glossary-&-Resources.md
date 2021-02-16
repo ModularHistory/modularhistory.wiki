@@ -5,6 +5,7 @@ This page introduces concepts and tools/technologies relevant to ModularHistory.
   * [API](#api)
   * [Containers](#containers)
   * [Database](#database)
+  * [IDE](#ide)
   * [Model-View-Controller (MVC) pattern](#model-view-controller-mvc-pattern)
     + [Models](#models)
     + [Views](#views)
@@ -47,6 +48,9 @@ ModularHistory uses containers for everything. Our web server, Django applicatio
 
 ## Database
 A database is a persistent collection of structured data controlled by a database management system (DBMS). Databases can be [relational](https://en.wikipedia.org/wiki/Relational_database) (using SQL) or [non-relational](https://en.wikipedia.org/wiki/NoSQL) (NoSQL). ModularHistory uses a [PostgreSQL](https://www.postgresql.org/) relational database to store its collections of historical occurrences, quotes, sources, etc.
+
+## IDE
+An IDE (or _integrated development environment_) is a software application that makes programming easier by consolidating tools for editing source code, building executables, debugging, and other common activities of software development. Examples of IDEs include [PyCharm](https://www.jetbrains.com/pycharm/) and [Visual Studio Code](https://code.visualstudio.com/).
 
 ## Model-View-Controller (MVC) pattern
 [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) is a software design pattern that divides program logic into three interconnected elements: models, views, and controllers.
