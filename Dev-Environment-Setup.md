@@ -56,27 +56,22 @@
 1. Open a `bash` shell.
    * On MacOS or Linux, open the Terminal app (or your terminal application of choice, e.g., iTerm).
    * On Windows, open the Ubuntu 18.04 LTS app. ([This requires WSL](#windows-prereqs).)
-2. `cd` to the home directory.
+2. Using the command below, clone the modularhistory repo _into the home directory_ and enter the project directory.
 
    ```
-   cd ~
+   git clone https://github.com/ModularHistory/modularhistory.git ~ && cd ~/modularhistory
    ```
-3. Clone the modularhistory repo and enter the project directory.
-
-   ```
-   git clone https://github.com/ModularHistory/modularhistory.git && cd modularhistory
-   ```
-4. Run ModularHistory's setup script (using a bash subshell). **Warning**: This could take a while to complete. For the most part, you can leave it running without paying attention to it; however, it may prompt for your password a couple times in order to install packages that require root access.
+3. Run ModularHistory's setup script (using a bash subshell). **Warning**: This could take a while to complete. For the most part, you can leave it running without paying attention to it; however, it may prompt for your password a couple times in order to install packages that require root access.
 
    ```
    bash setup.sh
    ```
-5. Watch the container logs to make sure things are healthy.
+4. Watch the container logs to make sure things are healthy.
 
    ```
    docker-compose logs -f
    ```
-6. Open the project in Visual Studio Code.
+5. Open the project in Visual Studio Code.
 
    ```
    code .
