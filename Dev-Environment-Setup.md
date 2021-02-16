@@ -32,7 +32,6 @@
 </details>
 
 ## Universal prereqs
-* [Python 3.7+](https://docs.python-guide.org/starting/installation/)
 * A [GitHub Personal Access Token](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token) with `repo` and `workflow` permissions
 * **Recommended**: [Visual Studio Code](https://code.visualstudio.com/) IDE
 
