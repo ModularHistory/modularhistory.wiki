@@ -6,9 +6,6 @@
       <li>
         <a href="https://docs.docker.com/docker-for-mac/install/">Docker Desktop for Mac</a>
       </li>
-      <li>
-        <a href="#universal-prereqs">universal prereqs</a>
-      </li>
     </ul>
 </details>
 
@@ -45,15 +42,16 @@
         </ul>
         </details>
       </li>
-      <li>
-        <a href="#universal-prereqs">universal prereqs</a>
-      </li>
     </ul>
   * Applications that run on Linux in production (like ModularHistory.com) cannot be reliably developed on Windows, because key software (including Python) behaves differently on Windows vs. Unix-based operating systems. Windows Subsystem for Linux solves this problem.
 </details>
 
+***
+
 ## Universal prereqs
 * **Recommended**: [Visual Studio Code](https://code.visualstudio.com/) IDE
+
+***
 
 # Setup steps
 1. Open a `bash` shell.
