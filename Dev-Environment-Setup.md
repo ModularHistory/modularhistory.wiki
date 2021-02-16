@@ -49,7 +49,7 @@
 ***
 
 ## Universal prereqs
-* **Recommended**: [Visual Studio Code](https://code.visualstudio.com/) IDE
+* [Visual Studio Code](https://code.visualstudio.com/) IDE
 
 ***
 
@@ -57,8 +57,11 @@
 1. Open a `bash` shell.
    * On MacOS or Linux, open the Terminal app (or your terminal application of choice, e.g., iTerm).
    * On Windows, open the Ubuntu 18.04 LTS app. ([This requires WSL](#windows-prereqs).)
-2. `cd` to the directory that will contain your copy of the modularhistory project. **Note**: Windows users might want to use a directory in the mounted Windows filesystem (e.g., `/mnt/c/Users/$USER`) so that the project can be easily opened in an IDE like [Visual Studio Code](https://code.visualstudio.com/) or [PyCharm](https://www.jetbrains.com/pycharm/).
+2. `cd` to the home directory.
 
+   ```
+   cd ~
+   ```
 3. Clone the modularhistory repo and enter the project directory.
 
    ```
@@ -78,6 +81,11 @@
 
    ```
    docker-compose logs -f
+   ```
+7. Open the project in Visual Studio Code.
+
+   ```
+   code .
    ```
 
 ## Troubleshooting
