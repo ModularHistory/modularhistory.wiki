@@ -12,7 +12,7 @@
 ## Windows prereqs
 <details>
   <summary>Click to expand</summary>
-    <ul>
+    <ol>
       <li>
         <a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank">Windows Subsystem for Linux</a> with <u><strong>WSL 2</strong></u> and <u><strong>Ubuntu 18.04</strong></u>.*
       </li>
@@ -42,7 +42,7 @@
         </ul>
         </details>
       </li>
-    </ul>
+    </ol>
   * Applications that run on Linux in production (like ModularHistory.com) cannot be reliably developed on Windows, because key software (including Python) behaves differently on Windows vs. Unix-based operating systems. Windows Subsystem for Linux solves this problem.
 </details>
 
