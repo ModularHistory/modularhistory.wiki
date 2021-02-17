@@ -55,8 +55,6 @@
 1. Install [Visual Studio Code](https://code.visualstudio.com/).
 2. **MacOS users**: To add `code` to PATH, follow the directions at [https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line](https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line).
 
-**Note**: Project settings for the Visual Studio Code IDE are included in ModularHistory's source code (in the `.vscode` directory).
-
 ***
 
 # Setup steps
