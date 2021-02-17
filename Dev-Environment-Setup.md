@@ -51,7 +51,12 @@
 ***
 
 ## Universal prereqs
-* [Visual Studio Code](https://code.visualstudio.com/) IDE
+### Visual Studio Code IDE
+Install [Visual Studio Code](https://code.visualstudio.com/).
+
+**MacOS users**: To add `code` to PATH, follow the directions at [https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line](https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line).
+
+Project settings for the Visual Studio Code IDE are included in ModularHistory's source code (in the `.vscode` directory).
 
 ***
 
