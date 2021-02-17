@@ -52,11 +52,10 @@
 
 ## Universal prereqs
 ### Visual Studio Code IDE
-Install [Visual Studio Code](https://code.visualstudio.com/).
+1. Install [Visual Studio Code](https://code.visualstudio.com/).
+2. **MacOS users**: To add `code` to PATH, follow the directions at [https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line](https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line).
 
-**MacOS users**: To add `code` to PATH, follow the directions at [https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line](https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line).
-
-Project settings for the Visual Studio Code IDE are included in ModularHistory's source code (in the `.vscode` directory).
+**Note**: Project settings for the Visual Studio Code IDE are included in ModularHistory's source code (in the `.vscode` directory).
 
 ***
 
@@ -84,6 +83,7 @@ Project settings for the Visual Studio Code IDE are included in ModularHistory's
    ```
    code .
    ```
+6. Install the Visual Studio Code plugins that are recommended for the project workspace.
 
 ## Troubleshooting
 If the setup script fails (and doesn't provide instructions on how to proceed), please [report the issue](https://github.com/ModularHistory/modularhistory/issues).
