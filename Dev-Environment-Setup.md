@@ -60,7 +60,7 @@
 # Setup steps
 1. Open a `bash` shell.
    * On MacOS, use your preferred terminal application (e.g., [iTerm2](https://iterm2.com/) or the standard Terminal application).
-   * On Windows, open the Ubuntu 20.04 LTS app. ([This requires WSL](#windows-prereqs).)
+   * On Windows, open the Ubuntu 20.04 LTS app. (This requires [WSL](#windows-prereqs).)
 2. Using the command below, clone the modularhistory repo _into the home directory_ and enter the project directory.
 
    ```
