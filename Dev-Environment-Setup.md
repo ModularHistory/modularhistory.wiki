@@ -17,7 +17,7 @@
   <summary>Click to expand</summary>
     <ol>
       <li>
-        <a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank">Windows Subsystem for Linux</a> with <u><strong>WSL 2</strong></u> and <u><strong>Ubuntu 18.04</strong></u>.
+        <a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank">Windows Subsystem for Linux</a> with <u><strong>WSL 2</strong></u> and <u><strong>Ubuntu 120.04</strong></u>.
       </li>
       <li>
         <a href="https://docs.docker.com/docker-for-windows/install/" target="_blank">Docker Desktop for Windows</a>
@@ -29,17 +29,17 @@
       <li>
         <details>
         <summary>
-          <strong>Recommended</strong>: <a href="https://www.microsoft.com/store/productId/9N0DX20HK701" target="_blank">Windows Terminal</a>, with the default shell set to Ubuntu-18.04.
+          <strong>Recommended</strong>: <a href="https://www.microsoft.com/store/productId/9N0DX20HK701" target="_blank">Windows Terminal</a>, with the default shell set to Ubuntu-20.04.
         </summary>
         <ul>
           <li>
-            To make Ubuntu-18.04 the default shell for Windows Terminal, click Settings, as shown below:
+            To make Ubuntu-20.04 the default shell for Windows Terminal, click Settings, as shown below:
             <div><img src="https://user-images.githubusercontent.com/25336795/108099834-f4f3d780-7039-11eb-8fef-517aafb8b331.PNG" width="750px" /></div>
             Then, in the settings.json file, replace the "defaultProfile" value with the guid of Windows.Terminal.Wsl, as shown below:
             <div><img src="https://user-images.githubusercontent.com/25336795/108099846-f9b88b80-7039-11eb-86df-7b72591dd987.PNG" width="750px" /></div>
           </li>
           <li>
-            Alternatively, to open a shell in your Linux subsystem without making WSL the default shell, just click the caret and select Ubuntu 18.04, as shown below:
+            Alternatively, to open a shell in your Linux subsystem without making WSL the default shell, just click the caret and select Ubuntu 20.04, as shown below:
   <div><img src="https://user-images.githubusercontent.com/25336795/107825095-60d2f900-6d37-11eb-9ac7-6e2f2bc37240.PNG" width="750px" /></div>
           </li>
         </ul>
@@ -60,7 +60,7 @@
 # Setup steps
 1. Open a `bash` shell.
    * On MacOS, use your preferred terminal application (e.g., [iTerm2](https://iterm2.com/) or the standard Terminal application).
-   * On Windows, open the Ubuntu 18.04 LTS app. ([This requires WSL](#windows-prereqs).)
+   * On Windows, open the Ubuntu 20.04 LTS app. ([This requires WSL](#windows-prereqs).)
 2. Using the command below, clone the modularhistory repo _into the home directory_ and enter the project directory.
 
    ```
