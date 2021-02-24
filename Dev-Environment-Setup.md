@@ -85,7 +85,7 @@ Follow these steps to set up your dev environment:
    code .
    ```
 6. Install the Visual Studio Code plugins that are recommended for the project workspace.
-7. Setup complete! Read the [Contribution Guidelines](https://github.com/ModularHistory/modularhistory/wiki/Contribution-Guidelines) before starting development.
+7. Setup complete! Read the [Development Guidelines](https://github.com/ModularHistory/modularhistory/wiki/Development-Guidelines) before starting development.
 
 ## Troubleshooting
 ### docker.errors.DockerException: Error while fetching server API version: 502 Server Error ...
