@@ -71,6 +71,7 @@
    ```
    bash setup.sh
    ```
+   If you encounter any errors in running the setup script, see [Troubleshooting](#troubleshooting) for guidance.
 4. Watch the container logs to make sure things are healthy.
 
    ```
