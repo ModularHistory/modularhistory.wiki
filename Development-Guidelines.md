@@ -32,7 +32,7 @@ git checkout -b 234
 * [Commit your changes periodically](https://sethrobertson.github.io/GitBestPractices/)!
 * Before running database migrations, create a db backup: `python manage.py dbbackup`
 
-### Run tests
+## 3. Run tests
 
 After adding some code, run tests:
 
@@ -48,7 +48,7 @@ To view an HTML report of the coverage results, run the following:
 poetry run coverage html
 ```
 
-### Use code linters
+## 4. Use linters
 
 Lint the code:
 
@@ -58,7 +58,7 @@ poetry run invoke lint
 
 Fix any problems identified by the linters, then run tests again.
 
-### Push your changes; create a pull request
+## 5. Push your changes; create a pull request
 
 Push your changes:
 
