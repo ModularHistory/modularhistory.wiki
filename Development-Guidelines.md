@@ -1,12 +1,23 @@
-Work in progress can be tracked on ModularHistory's [public kanban board](https://github.com/ModularHistory/modularhistory/projects/1).
+Work in progress can be tracked in ModularHistory's [Jira workspace](https://modularhistory.atlassian.net/secure/Dashboard.jspa?selectPageId=10001) or on ModularHistory's [public kanban board](https://github.com/ModularHistory/modularhistory/projects/1).
 
+# Setup
 For instructions on setting up a development environment, see [Dev Environment Setup](https://github.com/ModularHistory/modularhistory/wiki/Dev-Environment-Setup).
 
-### Create a branch off of `main`
+# Development Process
 
-To create branches without forking the project, you must be a repository member. Otherwise, you can fork the project and then create a branch.
+## 1. Create a branch
 
-**All development efforts should be associated with an [issue](https://github.com/ModularHistory/modularhistory/issues).** Your branch name should be the issue number. For example, to create a branch for issue #234, you could use the following: 
+To create branches without forking the project, you must be a repository member. (Otherwise, you can fork the project and then create a branch.)
+
+**All development efforts should be associated with an **issue** in [Jira](https://modularhistory.atlassian.net/) or in [GitHub Issues](https://github.com/ModularHistory/modularhistory/issues).** Your branch name should be the issue number. For example, to create a branch for MH-100, you could use the following: 
+
+```
+git checkout main && git pull
+
+git checkout -b MH-100
+```
+
+Or, to create a branch for GitHub issue #234, you could use the following: 
 
 ```
 git checkout main && git pull
@@ -14,7 +25,7 @@ git checkout main && git pull
 git checkout -b 234
 ```
 
-### Make your changes
+## 2. Make your changes
 
 * Keep your change set as succinct as possible (so that it is easy to review; so that it is easy to test and debug; and so that history can be tracked accurately).
     * Focus on [the issue](https://github.com/ModularHistory/modularhistory/issues). If you notice something else that should be fixed or improved, create a separate issue and add a `TODO: <link to issue>` comment above the problematic code.
