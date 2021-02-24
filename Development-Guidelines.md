@@ -27,8 +27,8 @@ git checkout -b 234
 
 ## 2. Make your changes
 
-* Keep your change set as succinct as possible (so that it is easy to review; so that it is easy to test and debug; and so that history can be tracked accurately).
-    * Focus on [the issue](https://github.com/ModularHistory/modularhistory/issues). If you notice something else that should be fixed or improved, create a separate issue and add a `TODO: <link to issue>` comment above the problematic code.
+* Keep your change set as succinct as possible (so that it is easy to review, test, debug, etc.).
+    * If you notice something that should be fixed or improved but is unrelated to your story/issue, create a separate issue and add a `TODO: <link to issue>` comment above the problematic code.
 * [Commit your changes periodically](https://sethrobertson.github.io/GitBestPractices/)!
 * Before running database migrations, create a db backup: `python manage.py dbbackup`
 
