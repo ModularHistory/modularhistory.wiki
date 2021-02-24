@@ -37,7 +37,7 @@ git checkout -b 234
 After adding some code, run tests:
 
 ```
-invoke test
+poetry run invoke test
 ```
 
 ModularHistory's Python tests are run with [pytest](https://pytest.org/) and [Coverage.py](https://coverage.readthedocs.io/). Coverage.py provides information about what tests are missing (and need to be added). 
@@ -45,7 +45,7 @@ ModularHistory's Python tests are run with [pytest](https://pytest.org/) and [Co
 To view an HTML report of the coverage results, run the following:
 
 ```
-coverage html
+poetry run coverage html
 ```
 
 ### Use code linters
@@ -53,7 +53,7 @@ coverage html
 Lint the code:
 
 ```
-invoke lint
+poetry run invoke lint
 ```
 
 Fix any problems identified by the linters, then run tests again.
@@ -66,6 +66,10 @@ Push your changes:
 git push
 ```
 
-The output from this command should include a link to create a pull request. When you create the pull request, add a comment to the pull request description saying `closes <issue#>`, e.g., `closes 234`. This comment will automatically cause the issue to be linked to your pull request, so that the issue is automatically closed after the pull request is approved and merged to the `main` branch.
+The output from this command should include a link to create a pull request. When you create the pull request, 
+
+**If the change set is associated with a Jira issue**, preface the title of the pull request with the issue key. For example, the title of the pull request could be `MH-100: add JavaScript linter`. This will automatically result in the pull request being linked to the Jira issue (so that Jira users can easily access the pull request).
+
+**If the change set is associated with a GitHub issue**, add a comment to the pull request description saying `closes <issue#>`, e.g., `closes 234`. This comment will automatically cause the issue to be linked to your pull request, so that the issue is automatically closed after the pull request is approved and merged to the `main` branch.
 
 To improve the odds of your pull request being reviewed quickly, you can tag one or more reviewers in a separate comment on the pull request (e.g., `@jacob`).
