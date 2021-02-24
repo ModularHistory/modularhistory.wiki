@@ -58,6 +58,8 @@
 ***
 
 # Setup steps
+Follow these steps to set up your dev environment:
+
 1. Open a `bash` shell.
    * On MacOS, use your preferred terminal application (e.g., [iTerm2](https://iterm2.com/) or the standard Terminal application).
    * On Windows, open the Ubuntu 20.04 LTS app. (This requires [WSL](#windows-prereqs).)
@@ -83,6 +85,7 @@
    code .
    ```
 6. Install the Visual Studio Code plugins that are recommended for the project workspace.
+7. Setup complete! Read the [Contribution Guidelines](https://github.com/ModularHistory/modularhistory/wiki/Contribution-Guidelines) before starting development.
 
 ## Troubleshooting
 ### docker.errors.DockerException: Error while fetching server API version: 502 Server Error ...
