@@ -24,7 +24,7 @@
       </li>
       <li>
         <a href="https://docs.docker.com/docker-for-windows/wsl/#install" target="_blank">WSL integration</a> to allow executing Docker commands within your Linux subsystem
-        <div><img src="https://user-images.githubusercontent.com/25336795/108016335-1f587d00-6fc7-11eb-8c34-b149700cfd04.png" width="500px" /></div>
+        <div><img src="https://user-images.githubusercontent.com/25336795/109216955-0a6bae80-776a-11eb-84ea-f203221f1ae5.PNG" width="550px" /></div>
       </li>
       <li>
         <details>
