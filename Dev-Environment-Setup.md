@@ -103,8 +103,8 @@ Here are some things you might try:
   ```
   wsl --list --verbose
   ```
-* Uninstall and reinstall Docker Desktop with WSL 2 integration. Then, after starting up the Docker Desktop app, reset the Docker WSL distro to factory defaults if prompted to do so.
 * Restart your computer.
+* Uninstall Docker Desktop, restart your computer, and reinstall Docker Desktop (with WSL 2 integration). After starting up the Docker Desktop app, reset the Docker WSL distro to factory defaults if prompted to do so.
 
 ### Other issues
 If the setup script fails (and doesn't provide instructions on how to proceed), please [report the issue](https://github.com/ModularHistory/modularhistory/issues).
