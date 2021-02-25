@@ -95,5 +95,13 @@ Follow these steps to set up your dev environment:
 ### docker.errors.DockerException: Error while fetching server API version: 502 Server Error ...
 Update and/or restart Docker, then run the setup script again.
 
-### Other
+### Other Docker-related issues on Windows/WSL
+Confirm that you've taken care of the [Windows prereqs](#windows-prereqs).
+
+To verify that you are using WSL version 2, you can run the following _in Powershell_:
+```
+wsl --list --verbose
+```
+
+### Other issues
 If the setup script fails (and doesn't provide instructions on how to proceed), please [report the issue](https://github.com/ModularHistory/modularhistory/issues).
