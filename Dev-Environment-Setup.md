@@ -93,7 +93,7 @@ Follow these steps to set up your dev environment:
 
 ## Troubleshooting
 ### docker.errors.DockerException: Error while fetching server API version: 502 Server Error ...
-Restart Docker (or your computer), then run the setup script again.
+Update and/or restart Docker, then run the setup script again.
 
 ### Other
 If the setup script fails (and doesn't provide instructions on how to proceed), please [report the issue](https://github.com/ModularHistory/modularhistory/issues).
