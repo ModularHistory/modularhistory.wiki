@@ -55,7 +55,7 @@
 1. Install [Visual Studio Code](https://code.visualstudio.com/).
 2. **MacOS users**: To add `code` to PATH, follow the directions at [https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line](https://code.visualstudio.com/docs/setup/mac#_launching-from-the-command-line).
 ### Storage space
-ModularHistory takes up ~7 without media files. Including media files (downloaded during setup), it takes up ~14 GB. 
+ModularHistory takes up ~7 GB without media files. Including media files (downloaded during setup), it takes up ~14 GB. 
 
 For Windows users, WSL takes up another ~2 GB.
 
