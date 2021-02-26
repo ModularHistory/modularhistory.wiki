@@ -2,9 +2,10 @@
 ## MacOS prereqs
 <details>
   <summary>Click to expand</summary>
+    <p> </p>
     <ul>
       <li>
-        Current version of MacOS: BigSur 11.2.1+
+        Current version of MacOS: <u>BigSur 11.2.1+</u>
       </li>
       <li>
         <a href="https://docs.docker.com/docker-for-mac/install/">Docker Desktop for Mac</a>
@@ -15,6 +16,7 @@
 ## Windows prereqs
 <details>
   <summary>Click to expand</summary>
+    <p> </p>
     <ol>
       <li>
         <a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank">Windows Subsystem for Linux</a> with <u><strong>WSL 2</strong></u> and <u><strong>Ubuntu 20.04</strong></u>.
