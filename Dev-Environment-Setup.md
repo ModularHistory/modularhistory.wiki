@@ -100,13 +100,18 @@ Update and/or restart Docker, then run the setup script again.
 ### Other Docker-related issues on Windows/WSL
 Confirm that you've taken care of the [Windows prereqs](#windows-prereqs).
 
-Here are some things you might try:
+Here are some things you might want to try (in order):
 * To verify that you are using WSL version 2, run the following _in Powershell_:
   ```
   wsl --list --verbose
   ```
-* Restart your computer.
-* Uninstall Docker Desktop, restart your computer, reinstall Docker Desktop (with WSL 2 integration), and restart your computer again. After starting up the Docker Desktop app, reset the Docker WSL distro to factory defaults if prompted to do so.
+* Restart your computer. This is the magical solution to so many weird, unexpected issues encountered on Windows.
+* If simply restarting your computer does not work,
+  1. Uninstall Docker Desktop
+  2. Restart your computer
+  3. Reinstall Docker Desktop (with WSL 2 integration)
+  4. Restart your computer again
+  5. After starting up the Docker Desktop app, reset the Docker WSL distro to factory defaults if prompted to do so
 
 ### Other issues
 If the setup script fails (and doesn't provide instructions on how to proceed), please [report the issue](https://github.com/ModularHistory/modularhistory/issues).
