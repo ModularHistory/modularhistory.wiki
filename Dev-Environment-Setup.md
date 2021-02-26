@@ -4,7 +4,7 @@
   <summary>Click to expand</summary>
     <ul>
       <li>
-        Latest version of MacOS: BigSur 11.2.1
+        Current version of MacOS: BigSur 11.2.1+
       </li>
       <li>
         <a href="https://docs.docker.com/docker-for-mac/install/">Docker Desktop for Mac</a>
