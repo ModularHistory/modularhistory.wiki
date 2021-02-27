@@ -8,6 +8,8 @@
         Current version of MacOS: <u>BigSur 11.2.1+</u>
       </li>
       <li>
+         <a href="https://apps.apple.com/us/app/xcode/id497799835?mt=12" target"_blank">XCode developer tools</a>
+      <li>
         <a href="https://docs.docker.com/docker-for-mac/install/">Docker Desktop for Mac</a>
       </li>
     </ul>
