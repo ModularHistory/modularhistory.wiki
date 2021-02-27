@@ -10,7 +10,7 @@
       <li>
          <a href="https://apps.apple.com/us/app/xcode/id497799835?mt=12" target"_blank">XCode</a> developer tools
       <li>
-        <a href="https://docs.docker.com/docker-for-mac/install/">Docker Desktop for Mac</a>
+        <a href="https://docs.docker.com/docker-for-mac/install/">Docker Desktop</a>
       </li>
     </ul>
 </details>
