@@ -24,7 +24,7 @@
         <a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank">Windows Subsystem for Linux</a> with <u><strong>WSL 2</strong></u> and <u><strong>Ubuntu 20.04</strong></u>.
       </li>
       <li>
-        <a href="https://docs.docker.com/docker-for-windows/install/" target="_blank">Docker Desktop for Windows</a>
+        <a href="https://docs.docker.com/docker-for-windows/install/" target="_blank">Docker Desktop</a>
       </li>
       <li>
         <a href="https://docs.docker.com/docker-for-windows/wsl/#install" target="_blank">WSL integration</a> to allow executing Docker commands within your Linux subsystem
