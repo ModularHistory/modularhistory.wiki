@@ -22,6 +22,9 @@
     <ol>
       <li>
         <a href="https://docs.microsoft.com/en-us/windows/wsl/install-win10" target="_blank">Windows Subsystem for Linux</a> with <u><strong>WSL 2</strong></u> and <u><strong>Ubuntu 20.04</strong></u>.
+        <ul>
+          <li>Follow the installation instructions carefully!</li>
+        </ul>
       </li>
       <li>
         <a href="https://docs.docker.com/docker-for-windows/install/" target="_blank">Docker Desktop</a>
