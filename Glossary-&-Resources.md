@@ -2,6 +2,7 @@ This page introduces concepts and tools/technologies relevant to ModularHistory.
 
 ***
 - [Concepts](#concepts)
+  * [Affordance](#affordance)
   * [API](#api)
   * [Containers](#containers)
   * [Database](#database)
@@ -30,6 +31,11 @@ This page introduces concepts and tools/technologies relevant to ModularHistory.
 ***
 
 # Concepts
+
+## Affordance
+See "[Affordance in User Interface Design](https://uxdesign.cc/affordance-in-user-interface-design-3b4b0b361143)."
+
+An application "affords" an action if it makes it obviously possible to take the action.
 
 ## API
 An API, or Application Program Interface, is (conceptually) code that enables an application to respond to requests from other applications. An API defines the kinds of calls or requests that can be made from other applications, the data formats that should be used in requests (to the API provider), and the data formats that should be expected in responses (from the API provider). In the context of web apps, an API could allow a web app to accept an HTTP request from another application, process the request, and send back data as a response (typically in JSON format). 
