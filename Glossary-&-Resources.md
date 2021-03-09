@@ -28,7 +28,6 @@ This page introduces concepts and tools/technologies relevant to ModularHistory.
   * [Python](#python)
   * [React](#react)
 
-<small><i>Table of contents generated with <a href='http://ecotrust-canada.github.io/markdown-toc/'>markdown-toc</a></i></small>
 ***
 
 # Concepts
