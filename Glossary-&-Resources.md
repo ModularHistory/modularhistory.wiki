@@ -155,7 +155,7 @@ Generally, we don't have to deal with Postgres directly; we use the [Django ORM]
 * https://docs.python.org/3/tutorial/
 
 ## React
-[React](https://en.wikipedia.org/wiki/React_(web_framework)) is a JavaScript library for building user interfaces and/or reusable UI components. It is the basis of [Next.JS](#nextjs), the framework that ModularHistory uses for its front end. If you are new to React, consider using the following resources to ramp up:
+[React](https://en.wikipedia.org/wiki/React_(web_framework)) is a widely used JavaScript library for building user interfaces and/or reusable UI components. It is the basis of [Next.JS](#nextjs), the framework that ModularHistory uses for its front end. If you are new to React, consider using the following resources to ramp up:
 
 * [https://reactjs.org/docs/getting-started.html](https://reactjs.org/docs/getting-started.html)
 * Official tutorial: [https://reactjs.org/tutorial/tutorial.html](https://reactjs.org/tutorial/tutorial.html)
