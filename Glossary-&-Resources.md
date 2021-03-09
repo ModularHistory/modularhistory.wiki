@@ -38,27 +38,21 @@ See [https://www.interaction-design.org/literature/topics/affordances](https://w
 ## API
 An API, or Application Program Interface, is (conceptually) code that enables an application to respond to requests from other applications. In the context of web apps, an API could allow a web app to accept an HTTP request from another application, process the request, and send back data as a response (typically in JSON format). 
 
-<p class="bg-gray">
 One example of an API is the authentication API provided by Facebook, which enables any web application to allow users to sign in via Facebook. When a user attempts to sign in via Facebook, the web application sends a request to Facebook (using Facebook's API); Facebook authenticates the user; and Facebook sends back a JSON response (containing data like the authentication status, an access token, and an expiry time) to the web app, which then signs in the user.
-</p>
 
 ModularHistory's back-end Django application provides an API that enables ModularHistory's front-end Next.js application to dynamically request data from it. When the back-end Django app receives a request through its API, it queries ModularHistory's database (based on the request parameters); converts the resultant data (e.g., a list of historical occurrences) to JSON format; and sends the JSON response back to the front-end Next.js application, which processes the JSON and uses it to render the page that is displayed to the end user.
 
 ## Containers
 A container bundles an application's code with all of its software dependencies so that the application runs reliably in any computing environment (e.g., on a private server, in the cloud, or on a developer's laptop). For a slightly longer explanation, see "Containers 101: What are containers?" in https://cloud.google.com/containers. Containerization tools/softwares include [Docker](#docker) (used by ModularHistory) and LXC (also used by ModularHistory), among others. 
 
-<p class="bg-gray">
 In the case of Docker, each container is based on an "image": a lightweight, standalone, executable, [immutable](https://phoenixnap.com/kb/docker-image-vs-container#:~:text=A%20Docker%20image%20is%20an,sometimes%20referred%20to%20as%20snapshots.&text=A%20container%20is%2C%20ultimately%2C%20just%20a%20running%20image.) package of software that includes everything needed to run an application: code, runtime, system tools, system libraries, and settings. An image becomes a container at runtime (i.e., when the image is run).
-</p>
 
 ModularHistory uses containers for everything. Our web server, Django application, Next.JS application, PostgreSQL database, Redis cache, etc. are all containerized.
 
 ## Database
 A database is a persistent collection of structured data controlled by a database management system (DBMS). Databases can be [relational](https://en.wikipedia.org/wiki/Relational_database) (using SQL) or [non-relational](https://en.wikipedia.org/wiki/NoSQL) (NoSQL). 
 
-<p class="bg-gray">
 ModularHistory uses a [PostgreSQL](https://www.postgresql.org/) relational database to store its collections of historical occurrences, quotes, sources, etc.
-</p>
 
 Typically, developers interact with a database through an [ORM](#orm).
 
