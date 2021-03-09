@@ -6,6 +6,7 @@ This page introduces concepts and tools/technologies relevant to ModularHistory.
   * [API](#api)
   * [Containers](#containers)
   * [Database](#database)
+  * [Framework](#framework)
   * [IDE](#ide)
   * [Model-View-Controller (MVC) pattern](#model-view-controller-mvc-pattern)
     + [Models](#models)
@@ -42,7 +43,7 @@ An API, or Application Program Interface, is (conceptually) code that enables an
 
 One example of an API is the authentication API provided by Facebook, which enables any web application to allow users to sign in via Facebook. When a user attempts to sign in via Facebook, the web application sends a request to Facebook (using Facebook's API); Facebook authenticates the user; and Facebook sends back a JSON response (containing data like the authentication status, an access token, and an expiry time) to the web app, which then signs in the user. Incidentally, ModularHistory uses authentication APIs provided by Facebook, Twitter, and Google.
 
-ModularHistory's back-end Django application provides an API that enables ModularHistory's front-end Next.JS application to dynamically request data from it. When the back-end Django app receives a request through its API, it queries and/or modifies ModularHistory's database (based on the request parameters); serializes the resultant data (e.g., a list of historical occurrences) to JSON format; and sends the JSON response back to the front-end Next.JS application, which processes the JSON and uses it to render the page that is displayed to the end user.
+ModularHistory's back-end Django application provides an API that enables ModularHistory's front-end Next.js application to dynamically request data from it. When the back-end Django app receives a request through its API, it queries and/or modifies ModularHistory's database (based on the request parameters); serializes the resultant data (e.g., a list of historical occurrences) to JSON format; and sends the JSON response back to the front-end Next.js application, which processes the JSON and uses it to render the page that is displayed to the end user.
 
 ## Containers
 A container bundles an application's code with all of its software dependencies so that the application runs reliably in any computing environment (e.g., on a private server, in the cloud, or on a developer's laptop). For a slightly longer explanation, see "Containers 101: What are containers?" in https://cloud.google.com/containers. 
@@ -53,7 +54,17 @@ In the case of Docker, each container is based on an "image": a lightweight, sta
 ModularHistory uses containers for everything. Our web server, Django application, Next.JS application, PostgreSQL database, Redis cache, etc. are all containerized.
 
 ## Database
-A database is a persistent collection of structured data controlled by a database management system (DBMS). Databases can be [relational](https://en.wikipedia.org/wiki/Relational_database) (using SQL) or [non-relational](https://en.wikipedia.org/wiki/NoSQL) (NoSQL). ModularHistory uses a [PostgreSQL](https://www.postgresql.org/) relational database to store its collections of historical occurrences, quotes, sources, etc.
+A database is a persistent collection of structured data controlled by a database management system (DBMS). Databases can be [relational](https://en.wikipedia.org/wiki/Relational_database) (using SQL) or [non-relational](https://en.wikipedia.org/wiki/NoSQL) (NoSQL). 
+
+> ModularHistory uses a [PostgreSQL](https://www.postgresql.org/) relational database to store its collections of historical occurrences, quotes, sources, etc.
+
+Typically, developers interact with a database through an [ORM](#orm).
+
+## Framework
+
+In the context of software development, a framework is a library of code that acts as a platform for developing applications. Examples of frameworks include [Django](#django) (a Python web development framework) and [Next.js](#nextjs) (a JavaScript web development framework based on React), both of which are used by ModularHistory.
+
+Typically, a framework provides a skeleton for an application, and developers then add code to the skeleton. So, all projects that are based on the same framework can be expected to share a similar code structure.
 
 ## IDE
 An IDE (or _integrated development environment_) is a software application that makes programming easier by consolidating tools for editing source code, building executables, debugging, and other common activities of software development. Examples of IDEs include [PyCharm](https://www.jetbrains.com/pycharm/) and [Visual Studio Code](https://code.visualstudio.com/).
