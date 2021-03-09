@@ -70,7 +70,7 @@ Typically, a framework provides a skeleton for an application, and developers th
 An IDE (or _integrated development environment_) is a software application that makes programming easier by consolidating tools for editing source code, building executables, debugging, and other common activities of software development. Examples of IDEs include [PyCharm](https://www.jetbrains.com/pycharm/) and [Visual Studio Code](https://code.visualstudio.com/).
 
 ## Model-View-Controller (MVC) pattern
-[MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) is a software design pattern that divides program logic into three interconnected elements: models, views, and controllers.
+[MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) is a software design pattern that divides program logic into models, views, and controllers.
 
 ### Models
 Models are classes that control the structure and behavior of the objects the application works with (in ModularHistory's case, users, historical occurrences, quotes, sources, etc.) and the way those objects are stored in the database.
